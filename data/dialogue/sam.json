@@ -1,0 +1,79 @@
+{
+  "speaker": "Sam",
+  "generic": {
+    "distant": [
+      "Oh, hey. I'm not loitering, I'm deciding. It just takes me a while because I've only got enough for one thing.",
+      "Your bell sounds different from every other bell on this street. It's sort of flat, but I'd notice if you changed it."
+    ],
+    "familiar": [
+      "My mom says I spend more time here than at home, which isn't true, because I sleep at home. I did have to think about it, though.",
+      "I counted, and the third shelf from the door is the one everybody touches first. I don't know if that's useful, I was just waiting for the rain to stop."
+    ],
+    "close": [
+      "I told people at school that you run a whole shop and they didn't believe me, so I brought four of them in. They bought stuff, so I think you win that one.",
+      "If you ever need someone to sweep up or whatever, I'd do it. You wouldn't have to pay me much, but you'd have to pay me something, because I've seen how you do the books."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "Is it true a judge can just shut you down? That seems harsh, because you've got the only decent sandwiches between here and school.",
+      "I looked up Chapter 11, and it turns out there's no story in it. It's all about payments."
+    ],
+    "familiar": [
+      "When you do a big sale it's great for me, honestly. But then my mom waits for the next one, and I don't think that's what you were going for.",
+      "I've been telling everyone you're not closing. I realized afterwards that some of them hadn't heard you might be, so sorry about that."
+    ],
+    "close": [
+      "I asked if I could miss school for your hearing and they said it wasn't educational. I said it was literally a court, and they're thinking about it.",
+      "You don't talk about your dad much. That's fine, I just wanted to say that you can, and I'm pretty good at not making it weird."
+    ]
+  },
+  "crisis": [
+    "You okay? You've been staring at that same receipt since I came in. I can come back later, or I can stay and not talk, whichever is better."
+  ],
+  "hearing": [
+    "Good luck this week. I don't know what you say to someone going to court, so I got you a pencil, because it seemed like you'd need one."
+  ],
+  "ch2": {
+    "distant": [
+      "You beat the judge! Okay, I know that isn't how it works, but that's how I've been telling it.",
+      "So you just keep going now? I figured there'd be a certificate or something."
+    ],
+    "familiar": [
+      "I did a school report on your shop. I got a B because I didn't explain what credit was, so now I actually need you to explain what credit is.",
+      "You look less like you're about to be sick than you did a couple of months ago. That's supposed to be a nice thing to say."
+    ],
+    "close": [
+      "I saw some guy taking pictures of your building from across the street. I waved at him and he got in his car, so I wrote down what the car looked like.",
+      "I want to learn how the ordering works, if you ever have time. I'm not going to be a shopkeeper, I just like that you know when things will run out."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "Are you getting bigger? I'm asking because I have a spot by the radiator, and I'd like to know if the spot is safe.",
+      "Somebody at school said you're going fancy. I told them you still sell the cheap crisps, and I'd appreciate it if that stayed true."
+    ],
+    "familiar": [
+      "I tried one of those imported things and I didn't like it, but I kept thinking about it afterwards. I think that might be how you know it's expensive.",
+      "I did the sum you showed me, the one where you divide what you make by what you owe. I did it for my allowance and it turns out I'm in trouble."
+    ],
+    "close": [
+      "That car was outside again, so I went up and asked if they were lost. The man said he was working for the town, and then he asked me how old you were.",
+      "I told my mom I might want to run something one day. She said it's a lot of worry, and I said I know, I've been watching, and I still might."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "Is it true that this is the last court thing? Everyone at school wants to know, because my friend has a bet on it and he bet on you.",
+      "There's a notice on the lamppost with the shop's address on it. I took a picture in case it blows away, because things keep blowing away."
+    ],
+    "familiar": [
+      "I worked out how much you still owe and it's less than the start by quite a lot. I made a graph of it for math, and I got a good mark, so thanks.",
+      "If this place turned into a parking lot I'd have to hang around in a parking lot. I've thought about it, and it would mostly be the same but with no radiator."
+    ],
+    "close": [
+      "My mom says I should put this on my application, about helping here. I said I don't really help, and she said I should ask you, so I'm asking.",
+      "The Mayor asked me if I'd ever seen a grown-up in charge in here. I said I'd seen you, and he said that was very helpful, and now I wish I hadn't said it."
+    ]
+  }
+}

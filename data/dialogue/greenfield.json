@@ -1,0 +1,89 @@
+{
+  "speaker": "June Greenfield",
+  "generic": {
+    "distant": [
+      "Mind the gate, it only latches if you lift it. I've been meaning to fix that since my father ran the place, so you can see how that's going.",
+      "People ask why my carrots are crooked, and the answer is stones. They taste the same, but I've stopped trying to win that argument."
+    ],
+    "familiar": [
+      "We had a frost on Tuesday that wasn't in any forecast, so I was out at four in the morning covering beans with bedsheets. If you see a pillowcase in a crate, I'd like it back.",
+      "I sell to a big store two towns over as well, and they've never once asked how the farm is doing. You asked before you had your coat off."
+    ],
+    "close": [
+      "I've planted a row for your shop this year. It isn't in the contract or anything, I just wrote Finch on the stake so I'd know whose it was.",
+      "Walter helped us get the hay in the summer my father was ill. He was no use at all with a fork, but he came back every day until it was done."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "I don't know much about courts, but I know about bad years. You cut what you can, you keep the soil in shape, and you don't sell the tractor.",
+      "I'll need paying up front for now, and I'm sorry to say it. We had a shop close on us with a month of lettuce owing, and I'm still careful because of it."
+    ],
+    "familiar": [
+      "When you tell me on Friday what you want, I can pick it properly. When you ring in a panic on Wednesday, I'm pulling things that needed three more days.",
+      "The other growers were asking whether you'd last. I told them you turn up in the evening with mud on your shoes to talk about beans, and that settled it."
+    ],
+    "close": [
+      "If the judge wants somebody to speak for you, I can be there by nine as long as someone else does the milking. I've already asked my neighbor.",
+      "Whatever they decide about the shop, you'll have work here if you want it. I'd rather you didn't need it, because you've got a better eye for selling than for weeding."
+    ]
+  },
+  "crisis": [
+    "You've got the look I had the year the well went. Tell me what you can really afford this week and we'll plan around that, because guessing is what got me in trouble."
+  ],
+  "hearing": [
+    "Is it this week you go before the judge? I'll be thinking of you, though I'll be doing it from under a tractor, so don't expect a card."
+  ],
+  "ch2": {
+    "distant": [
+      "I heard you got through your first review, so I brought the good strawberries. They're the small ones, since the big ones are mostly water.",
+      "It felt like the first dry day after a wet spring when I heard you were still open. There's plenty left to do, but you can get out and do it."
+    ],
+    "familiar": [
+      "I can wait on the money a bit once I know you, because beans don't send me bills until the end of the season either. Just don't make me come and ask for it.",
+      "I met your Mrs. Castellan at the market. She smelled every single tomato on my table and then bought the ugliest one, so I think we'll get along."
+    ],
+    "close": [
+      "The big store wanted all of my strawberries this year. I told them that some were spoken for, and I enjoyed it more than I should have.",
+      "I finally fixed the gate. I'm telling you because you're the only one who'd have noticed, and also because I'm quite proud of it."
+    ]
+  },
+  "credit": {
+    "granted": [
+      "All right, three weeks. I've shaken on it, and I had soil on my hand, so that makes it official around here.",
+      "Let's say six weeks. That's about as long as a row of lettuce takes, so I'll plant one when you order and we'll see who's first."
+    ],
+    "refused": [
+      "I'd like to, but I got burned once and I've still got the bill in a drawer. Give me a few more regular weeks first.",
+      "Not this time, sorry. It's nothing you did wrong, I just need to see how you get on with the court before I wait on money."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "My neighbor bought a second barn the year he had one good harvest. It's a lovely barn, and he spends most of his time now working out how to pay for it.",
+      "If you're going to get bigger, tell me a season ahead. I can plant for you, but I can't do much about it once the rows are in."
+    ],
+    "familiar": [
+      "I looked at a new tractor again and then I went home and greased the old one. I'll buy it when I can still pay for it in a bad year, and I'd say the same about shelves.",
+      "You've got people coming in from my side of the valley now. They tell me about it when they buy eggs, as though I hadn't been selling to you the whole time."
+    ],
+    "close": [
+      "Some men came by asking what I'd want for the lower field, and they had a map with your street on it as well. I told them the field wasn't doing anything wrong where it was.",
+      "I used to think growing meant more land. These days I think it means the same land and fewer mistakes, and I got that idea from watching you with your ledger."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "The last field of the day is where people get careless with the machinery. I'd go steady if I were you, and I'd stop for lunch.",
+      "They've pinned a notice on my gate as well as on your street. I used the back of it for a shopping list, but I read the front first."
+    ],
+    "familiar": [
+      "I've put you down for next year without asking. I've never done that for a shop with a court date, and I didn't lose any sleep over it.",
+      "You can tell how a farm is doing by its fences, and I look at your shelves the same way. There's nothing leaning, and it's been that way for a good while."
+    ],
+    "close": [
+      "Your dad and I shook hands over that first egg order at my kitchen table. I'd know him in the dark by the way he knocks, and I'd swear to it if anyone asked.",
+      "I told the men with the map that I wasn't selling, and they said that wasn't quite how it worked. I've been thinking about how they said it, so you keep your papers somewhere safe."
+    ]
+  }
+}

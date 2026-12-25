@@ -1,0 +1,75 @@
+{
+  "speaker": "Cass Pennywhistle",
+  "generic": {
+    "distant": [
+      "Pennywhistle Supply! If somebody ordered too much of it, I've got it, and if nobody ordered it at all, I've probably got that too.",
+      "Don't mind the dents, the dents are cosmetic. The tins without labels are more of an adventure, so I keep those at the back."
+    ],
+    "familiar": [
+      "I once bought nine hundred umbrellas in the middle of a drought. It rained in the end, but I'd like you to picture the four months before that.",
+      "People think I'm careless because I talk fast. I've got every slip since I opened, in order, and I could find you any one of them in a minute."
+    ],
+    "close": [
+      "I grew up over a shop that didn't make it, and I still can't walk past an empty window. I think that's half of why I sell what other people give up on.",
+      "I had a really good joke about peaches for you, and then I got here and just wanted to know how you were. Don't tell anyone, I've got a reputation."
+    ]
+  },
+  "ch2": {
+    "distant": [
+      "I read about you in the court notices, and I'll be honest, that's where I find most of my customers. Usually I'm buying what's left, though, so this is a nice change.",
+      "Hartmann says I'm a menace, doesn't he? We've been neighbors for fifteen years, and he still counts his fingers after we shake hands."
+    ],
+    "familiar": [
+      "You didn't haggle, and it threw me off completely. I went home and worked out that you'd just read the price list, which nobody has ever done.",
+      "A fellow from the town hall wanted to know what I'd charge to clear out a shop on this street in a hurry. I said I only clear out shops that have closed."
+    ],
+    "close": [
+      "I had you down as a clearance job, back when I first saw the notice. I've crossed that out now, and I did it in pen.",
+      "If you do get through this, I'm hanging your court notice in my office with a big line through it. It'd be the only one I've got with a happy ending."
+    ]
+  },
+  "crisis": [
+    "I know that face, I see it across a lot of counters. Don't buy a thing from me this week unless you're sure it'll sell, and yes, I heard myself say that."
+  ],
+  "hearing": [
+    "Court this week, is it? Whatever they ask, don't try to be funny. I've tried it for you, and I can report that it doesn't help."
+  ],
+  "credit": {
+    "granted": [
+      "Three weeks, done! See how easy that was? I'll have it typed up, and I'll even spell your name right.",
+      "Six weeks, and you're getting it because you've never once made me chase you. You'd be amazed how rare that is in my line."
+    ],
+    "refused": [
+      "I'd love to, I really would, but I've got a wall of unpaid slips and there's no room for another one. Get your record up and we'll talk.",
+      "Can't do it this week, friend. I take chances on tinned peaches, not on paperwork."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "Going upmarket, are we? I'm not offended, I've got a crate of slightly chipped teapots that'd go beautifully with whatever Rosa's selling you.",
+      "Half my warehouse used to be somebody's expansion. It's good quality stuff, too, because people always buy the best shelving right before they run out of money."
+    ],
+    "familiar": [
+      "I can always tell why a shop closed by what's left in it. When it's all fixtures and hardly any stock, somebody fell in love with the building.",
+      "I've been offered first refusal on everything between the bakery and the corner. I asked who was closing, and the fellow said nobody was yet, which I didn't care for."
+    ],
+    "close": [
+      "My mum and dad put in a new shop front in the spring and closed in the autumn. It was a beautiful front, and I'd have given anything for them to have fixed the roof and kept the change.",
+      "I've got a set of oak shelves that I've never put on the price list. I'm not giving them away, but I'd let you have them for what I paid, and I don't say that to people."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "I had my van valued last week and it came out at less than the stereo. You're about to be the most respectable customer I've got, so I thought I'd better know where I stood.",
+      "Nobody's ever finished one of these while I was supplying them. I usually come in at the end with a trolley, so I'm not sure what I'm supposed to wear."
+    ],
+    "familiar": [
+      "That fellow with the first refusal rang me again, and he wanted to know if I'd take your fixtures. I told him they were in use, and he said to keep the week free.",
+      "You could've gone for the cheap end of everything and you didn't. I sell the cheap end of everything, so you can take that as an expert opinion."
+    ],
+    "close": [
+      "Your dad once drove forty miles to give me back a tenner I'd overpaid him. You don't forget a face like that, not when he's standing in the rain with your tenner.",
+      "I've cleared my diary for your last day in court. If it goes well I'm bringing the oak shelves round, and if it doesn't I'm bringing the van and we'll hide the good stuff."
+    ]
+  }
+}

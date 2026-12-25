@@ -1,0 +1,89 @@
+{
+  "speaker": "Otto Hartmann",
+  "generic": {
+    "distant": [
+      "The sign says Hartmann & Sons, but both sons went into dentistry. I kept the sign because it was already paid for.",
+      "Your father ordered on a Friday for twenty-two years. I could set the warehouse clock by him, and I'd like to be able to say the same of you."
+    ],
+    "familiar": [
+      "I had a customer who bought everything at the last minute and called it staying nimble. I called it paying me forty percent more, and I sent him a card every Christmas.",
+      "Come round the back next time, because the front door sticks and the coffee is in the back anyway. My wife says it is terrible coffee, but it is hot."
+    ],
+    "close": [
+      "I taught Walter to count a pallet by looking at one corner of it. If you have a morning free I'll teach you, since I can't very well teach the dentists.",
+      "You know that I don't give advice, because advice is free and I am a wholesaler. But I put the good flour on your shelf in the warehouse this week."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "A shop under the court pays before the truck leaves, and I would say the same to my own cousin. Pay on time for a while and we'll see what else we can talk about.",
+      "Three of my accounts have gone through Chapter 11, and one of them came out. She ordered the same amount every week and never once raised her voice at a driver."
+    ],
+    "familiar": [
+      "My driver says you check the delivery against the slip before you sign. He complained about it for the whole ride home, so I knew you were doing it properly.",
+      "If the judge wants to know whether Finch & Son is a good account, I can answer in one sentence. I have been practicing to get it down from four."
+    ],
+    "close": [
+      "When the court asks me about you, I'll bring the order book and let them turn the pages. It says it better than I would.",
+      "I've lost accounts before and slept perfectly well. I would not sleep well over this one, and at my age I need the sleep."
+    ]
+  },
+  "crisis": [
+    "I hear things, because drivers talk. Order less if you need to, since I would rather sell you a small lot every week than one large lot and then nothing."
+  ],
+  "hearing": [
+    "You have court this week, yes? Wear the good shoes, and stand up straight when they talk about the suppliers, because that part is about me."
+  ],
+  "ch2": {
+    "distant": [
+      "So the judge has had a look at you and you are still ordering flour. Good, because I had already loaded the truck.",
+      "My wife read about your review in the paper and cut it out. It's on the wall next to the dentists."
+    ],
+    "familiar": [
+      "When I give a shop three weeks to pay, I am really asking whether it will be there in three weeks. With you I would not need to ask, although I would still write it down.",
+      "Pennywhistle offered to buy my old stock again. I said no, because then I would have to hear about it from both sides."
+    ],
+    "close": [
+      "I told my wife how the shop is doing under you. She said it was about time somebody in that family owned a calendar, and then she asked if you were eating enough.",
+      "If a payment is going to be late, come and say so to my face. I have forgiven a great deal in this warehouse, and never once by letter."
+    ]
+  },
+  "credit": {
+    "granted": [
+      "Good. You order, I ship, and you pay me three weeks later. My father shook hands on this with your grandfather, so be careful with it.",
+      "Six weeks, then. I give that to four shops in the county, and now I will have to tell the other three that they have company."
+    ],
+    "refused": [
+      "Not yet. Order from me steadily for a while and keep the court happy, and then ask me again. I don't mind being asked twice.",
+      "I like you, but I can't put liking on a balance sheet. Come back when we have done a little more business."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "You want to build something, I hear. Before you do, go and stand in the shop on your slowest day and ask whether that day can pay for it.",
+      "When I put in the second loading dock I did not sleep for a month. The dock was fine, but I had forgotten that it would also need sweeping."
+    ],
+    "familiar": [
+      "Mrs. Castellan tells me that you are thinking about saffron. I sell flour, and I will only say that nobody has ever sent flour back because they were frightened of it.",
+      "I hired three men the year business was good, and then I had to keep them busy the year that it wasn't. A new cost is like a son, because it does not go away when it is inconvenient."
+    ],
+    "close": [
+      "My wife asked me what I would do if you ordered twice as much. I said I would be proud for one day, and on the second day I would check that you had sold the first half.",
+      "Walter had a drawing for the back room, with a skylight. He showed it to me every spring for ten years, so if you ever build it, I would like to be the one who brings the first pallet in."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "My father paid off his mill on a Tuesday and opened as usual on the Wednesday. I recommend it, because the flour does not know that anything has changed.",
+      "So the judge will want to see savings. Good, because a business without savings is only a very long week."
+    ],
+    "familiar": [
+      "My sons ask why I speak of you at supper. I tell them that you owe less every week, and that they are welcome to become as interesting.",
+      "You could pay the bank more slowly and buy a better sign. I see that you do not, and I have said so to three other shopkeepers who needed to hear it."
+    ],
+    "close": [
+      "I have delivered to Walter Finch for twenty-two years, and I have his signature on every receipt. My wife wants the space in the attic, but I have told her that the boxes stay.",
+      "On the day the court lets you go, I will bring the pallet in myself. My back will complain about it for a week, and I will tell it that it was worth it."
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "speaker": "Mr. Okafor",
+  "generic": {
+    "distant": [
+      "I can't walk into a building without looking at the ceiling, so please don't take it personally. Yours is better than I expected, although that corner wants watching.",
+      "I buy my crew's lunch here because it's on the way to every job in town. That is a fine thing about a corner, and nobody can build you another one."
+    ],
+    "familiar": [
+      "I heard your door before I saw it, which means the top hinge is going. It's a ten-minute job now, or it's a new door in the winter.",
+      "My first foreman used to say that paint is for customers and gutters are for owners. I've never met anyone who enjoyed paying for gutters."
+    ],
+    "close": [
+      "I did the roof on this place with your father in one very hot week, and he sang the entire time. He knew two songs, and I still know both of them.",
+      "I keep a few boards from every job I'm proud of, and there's one from your back room in my workshop. It's a good building, so look after it."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "A shop in trouble always stops the repairs first, because nobody sees them. Then the customers feel it before they can say what's wrong, and they go somewhere else.",
+      "I've worked under a deadline or two. Do the part that holds up the rest first, and don't let anybody rush you into the trim."
+    ],
+    "familiar": [
+      "Put a little aside for the building every week, even in a bad one. I make a good living from the people who decided to wait.",
+      "The town had someone out measuring the frontage again. It's odd, because I usually hear about it when there's work coming, and nobody has told me a thing."
+    ],
+    "close": [
+      "If the court wants to know whether the building is sound, they can call me. I'll bring my own ladder and show them.",
+      "You run this place the way I'd want a site run, because you ask what it costs before you ask how it looks. Walter never got that far."
+    ]
+  },
+  "crisis": [
+    "When something gives way on a job, you prop it before you argue about whose fault it was. Work out what's holding the shop up this week and prop that."
+  ],
+  "hearing": [
+    "I'm on a roof the day of your hearing, but I can see the courthouse from there. Wave when you come out, and I'll know from how you do it."
+  ],
+  "ch2": {
+    "distant": [
+      "I hear the inspection went your way. I know it was a judge, but where I come from, anyone who walks through with a checklist is an inspector.",
+      "Now that the first review is done, look at the building again with fresh eyes. You'll have been too worried to see it properly."
+    ],
+    "familiar": [
+      "I buy lumber on thirty days, and it only works because I know what I'll be paid and when. The month I guessed was the longest month of my life.",
+      "I was asked to quote for pulling down a row on this street, and they wouldn't tell me which row. I told them that I don't price a job I'm not allowed to look at."
+    ],
+    "close": [
+      "Your father and I shook hands on that roof and neither of us wrote anything down. I've had a lawyer tell me since that it was foolish, and it's still the best roof I've done.",
+      "I measured your back wall while I was waiting for my sandwich. You could put a door there one day, if things keep going the way they are."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "Everybody who hires me knows what a job costs to build. Hardly anybody asks me what it'll cost to look after, and that's the bill that keeps coming.",
+      "If you're planning any work in here, do the dull part first. Nobody ever thanked me for wiring, but they'd have noticed if I'd left it out."
+    ],
+    "familiar": [
+      "I turned down a job on this street last week because the drawings had no owner's name on them. When I asked whose building it was, they told me not to worry about that yet.",
+      "Bigger rooms wear out faster, because there's more of them to wear. If you add to this place, add to what you set aside for repairs in the same week."
+    ],
+    "close": [
+      "I'd do your back room at cost, but you should make me give you a price in writing. I like you too much for a handshake, and I've learned what that leads to.",
+      "The survey stakes out front are set for a building with no shop in it. I've read enough of them to know, and I moved the one that was on your side."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "The last ten percent of a job takes as long as the first half. It's all snagging and touching up, and it's the only part the client ever looks at.",
+      "I saw the notice about the street. It says the town may review any building where the ownership isn't in order, and I've never seen that wording on one before."
+    ],
+    "familiar": [
+      "I'd keep going with the maintenance right to the end. I've seen people stop looking after a place the week before they got the keys, and it always shows.",
+      "Somebody asked me to price a demolition on this corner. I gave them a number so high that they laughed, and then they asked me when I could start, so I hung up."
+    ],
+    "close": [
+      "I did the wiring in here with your father holding the torch, and his name's on the permit next to mine. I keep copies of every permit I've ever pulled.",
+      "If anyone turns up with tools and no paperwork, you ring me and I'll be here in ten minutes. I'd like you to have that number by the till."
+    ]
+  }
+}

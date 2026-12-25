@@ -1,0 +1,104 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/DialogueBox.gd" id="1_box"]
+
+[sub_resource type="StyleBoxFlat" id="paper"]
+bg_color = Color(0.05, 0.095, 0.105, 1)
+border_color = Color(1, 0.82, 0.53, 1)
+border_width_top = 2
+content_margin_left = 32.0
+content_margin_top = 20.0
+content_margin_right = 32.0
+content_margin_bottom = 20.0
+
+[node name="DialogueBox" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_box")
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.06, 0.07, 0.92)
+
+[node name="Heading" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 200.0
+offset_top = 120.0
+offset_right = -200.0
+offset_bottom = 170.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.53, 1)
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 200.0
+offset_top = -258.0
+offset_right = -200.0
+offset_bottom = -42.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("paper")
+
+[node name="Row" type="HBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Portrait" type="TextureRect" parent="Panel/Row"]
+visible = false
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text" type="VBoxContainer" parent="Panel/Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Speaker" type="Label" parent="Panel/Row/Text"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.53, 1)
+theme_override_font_sizes/font_size = 24
+
+[node name="Line" type="RichTextLabel" parent="Panel/Row/Text"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 22
+
+[node name="Buttons" type="HBoxContainer" parent="Panel/Row/Text"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Choices" type="HBoxContainer" parent="Panel/Row/Text/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="Skip" type="Button" parent="Panel/Row/Text/Buttons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Skip scene"
+
+[node name="Continue" type="Button" parent="Panel/Row/Text/Buttons"]
+custom_minimum_size = Vector2(140, 44)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Continue"

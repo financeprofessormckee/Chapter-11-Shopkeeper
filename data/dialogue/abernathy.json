@@ -1,0 +1,79 @@
+{
+  "speaker": "Mrs. Abernathy",
+  "generic": {
+    "distant": [
+      "I've bought my tea here since your grandfather had the shop, and he used to weigh it with his thumb on the scale. I always let him, because he was lonely and I liked the conversation.",
+      "I only came in for matches, dear, but I find I can never leave a shop with one thing. It looks as though you've been stood up."
+    ],
+    "familiar": [
+      "I tell everyone at cards that the new prices are perfectly fair. Mind you, I also tell them I have never cheated at cards.",
+      "Your father used to save me the last ginger loaf on a Thursday. He said nobody else wanted it, and he told that lie for eleven years."
+    ],
+    "close": [
+      "I don't know where Walter has gone, but I knew him when he was six and he was a dreadful hider. He always came out when he heard somebody was cross with him.",
+      "I've written your name on the inside of my good recipe book. Don't fuss about it, you're simply next in line for the ginger loaf."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "They're saying at the post office that the court has you on eight weeks. I said that was nonsense, and then I came straight here to ask you if it was true.",
+      "I could do my shopping at the big store, since the bus stops right outside it. But then I would have to talk to the big store."
+    ],
+    "familiar": [
+      "I've started buying my sugar a pound at a time so that I have to come in more often. I thought it might help your numbers, though I don't really know how your numbers work.",
+      "Two of the ladies had stopped coming because they thought you'd closed already. I've had a word with them, and one of them is bringing her sister."
+    ],
+    "close": [
+      "I shall be in the second row at your review, wearing the blue hat. If the judge is unkind I intend to be seen disapproving.",
+      "When my husband died, this shop was the only place where people let me stand about. So if you ever need someone to stand about with, I have had a lot of practice."
+    ]
+  },
+  "crisis": [
+    "You've gone a bit pale, dear. I'll take two tins of the expensive tea today, and I don't want to hear a word about whether I need them."
+  ],
+  "hearing": [
+    "I've had the blue hat brushed for your hearing. Do eat something beforehand, because I've never known a person sound honest on an empty stomach."
+  ],
+  "ch2": {
+    "distant": [
+      "I told them all at cards that you'd come through the review, and I'm afraid I made it rather more dramatic than it was. You wept, in my version.",
+      "Now that the court has finished with you for a while, perhaps you could look into the ginger loaf. I haven't liked to mention it."
+    ],
+    "familiar": [
+      "I've been telling people you have an account with a proper importer now. I may have mentioned saffron, so if anyone asks, do try to look mysterious.",
+      "The Mayor held the door for me yesterday and asked how often I shop here. I said twice a day, dear, which is only true if you count looking in the window."
+    ],
+    "close": [
+      "Walter once told me that he'd never sell this place, not for any money. He was twenty at the time, but he went rather red, so I believed him.",
+      "I'm eighty-one and I've outlived three butchers and a cinema. I should like to see one thing on this street go on after me, and I've decided it's you."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "They tell me you may be doing the place up. I've no objection to a coat of paint, but I'd be obliged if you left the chair by the window where it is.",
+      "I went into the big store last week, purely to compare. Nobody spoke to me for forty minutes, so I came out and told the bus driver about you."
+    ],
+    "familiar": [
+      "One of the ladies wants to know if you'll have those little foreign biscuits. I told her that I would raise it with you, and now I have, so do try to look as though you're considering it.",
+      "A young man with a tripod asked me to step out of his way on the pavement. I've been standing on that pavement since before his mother was born, so I took my time about it."
+    ],
+    "close": [
+      "Your grandfather knocked through the back wall in 1961 and lived on boiled eggs until it was paid for. Walter always said it was the best year of his childhood, so I shouldn't be afraid of it.",
+      "I found an old photograph of the opening day and there's Walter in short trousers, holding the scissors. I'm keeping it safe for you, because it struck me that somebody ought to."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "I hear this is the last of it, dear. I've told the ladies to keep the day free, and one of them is bringing a cushion because those court benches are dreadful.",
+      "The council has put a notice on the lamppost, in very small print. I read all of it with my magnifying glass while the young man was still holding the ladder."
+    ],
+    "familiar": [
+      "I've filled a second page with signatures. The baker signed twice because he forgot he'd done it, so I've crossed one out and written a note, in case anybody checks.",
+      "When this is finished I expect you'll be too busy to talk to me. I'm joking, but only a little, so do go on putting the kettle on at four."
+    ],
+    "close": [
+      "I've known every Finch who stood behind that counter, and I could tell you which of them hummed. If anyone ever needs to be told who belongs in this shop, they may come and ask me.",
+      "I put that photograph of the opening day in a proper frame. It has all our names on the back in your grandmother's writing, and I have a feeling I ought to keep it somewhere dry."
+    ]
+  }
+}

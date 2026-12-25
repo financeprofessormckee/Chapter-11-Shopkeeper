@@ -1,0 +1,33 @@
+{
+  "heading": "The Mayor's motion   /   The courtroom, the same morning",
+  "lines": [
+    {"speaker": "Ms. Vasquez", "line": "Your Honor, there is a child sitting next to me who did everything this court asked. The Mayor has watched it happen for most of a year, and he waited until it was finished to say a word."},
+    {"speaker": "Judge Hartwell", "line": "I know this ordinance. It was written after a fire, so that the town could board up a dangerous house when nobody in it was old enough to ask. I do not see a dangerous house. I see a shop that pays its debts."},
+    {"speaker": "Aldous Crane", "line": "With respect, the ordinance doesn't say dangerous. It says held by a minor, and I read it several times to be sure. Your duty is to say what the law is, Your Honor, not what it should be."},
+    {"speaker": "", "line": "The judge reads the page again from the top, slowly, and then turns it over in case there is something helpful on the back."},
+    {
+      "speaker": "Judge Hartwell",
+      "line": "That is correct, and I have said it myself from this chair. Before I answer the motion, I would like to hear from the person it concerns. Is there anything you wish to say?",
+      "choices": [
+        {
+          "label": "It's our family's shop.",
+          "reply": [
+            {"speaker": "Judge Hartwell", "line": "I believe you, and I would like that to be enough. But the ordinance asks who holds the property today, and so far nobody has been able to show me a grown Finch."}
+          ]
+        },
+        {
+          "label": "We did all you asked.",
+          "reply": [
+            {"speaker": "Judge Hartwell", "line": "You did, and the record will say so whatever happens here. I am afraid that a promise kept is an answer to the bank's question, and the Mayor has asked a different one."}
+          ]
+        },
+        {
+          "label": "I don't know what to say.",
+          "reply": [
+            {"speaker": "Judge Hartwell", "line": "Then that is an honest answer, and I will not hold it against you. I have been sitting here for some minutes trying to think of what to say myself."}
+          ]
+        }
+      ]
+    }
+  ]
+}

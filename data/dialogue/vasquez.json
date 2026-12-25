@@ -1,0 +1,157 @@
+{
+  "speaker": "Ms. Vasquez",
+  "tips": {
+    "upgrade": [
+      "The judge wants to see at least one upgrade paid for by the review, and the Renovation is the first on the list. Buy it on a week when you'd still have the loan payment and a normal order left over.",
+      "Don't leave the upgrade for the last desk before the hearing, because the court counts what was finished before that week began. Sooner also gives you time to get used to the higher upkeep."
+    ],
+    "surplus": [
+      "The judge is counting weeks where the margin isn't negative, and wants five of the last eight. Every upgrade adds to the upkeep for good, so work out the new weekly cost before you agree to another one.",
+      "If the margin slipped after an upgrade, that's the upkeep arriving. Give the shop a few weeks to grow into it, and look at the price and the spoilage before you buy anything else."
+    ],
+    "coverage": [
+      "Debt coverage is what the shop earns in a week divided by the payment it owes. At $250 the court wants $300 of operating income on average, so that a slow week doesn't put the loan at risk.",
+      "Coverage is an average over eight weeks, so one bad week won't sink it and one good week won't save it. Maintenance and marketing both come out of it, and so does whatever spoils on the shelf."
+    ],
+    "funds": [
+      "The court wants $1,500 in cash at the review, and an upgrade comes straight out of that. If the choice is between another upgrade and the reserve, I'd keep the reserve.",
+      "Cash is measured after the loan payment and before new orders. Give yourself several quiet weeks between a big purchase and the hearing, so that the till has time to fill again."
+    ],
+    "payments": [
+      "The missed payment worries me more than anything else on your list, because the court reads it as a promise broken. Cut your order if you have to, but keep $250 in the till when you close the books.",
+      "What you miss gets added to the debt with a penalty on top, and you pay interest on it afterwards. If cash is short, let the marketing wait a week and make the payment."
+    ],
+    "cash": [
+      "You're under the $1,500 the judge wants to see. The easiest place to find it is the Planning Desk, since anything you leave unallocated stays in the reserve.",
+      "Before you spend your way out of a cash problem, look at the shelves. Stock you can't sell this week is money you've already handed to Hartmann.",
+      "The court looks at your cash after the debt payment and before new orders, so a strong final week counts for more than a clever plan."
+    ],
+    "margin": [
+      "The judge counts weeks where the margin isn't negative, so a small profit three weeks running does more for you than one very good week. Watch what you spend on marketing and maintenance, since it lands in the following week's books.",
+      "Look at what spoiled and what it cost to store before you touch your prices. Ordering close to what you actually sell is the cheapest improvement you can make to a margin.",
+      "A higher price helps the margin until customers decide it's unfair, and then you lose them slowly for weeks. Move it a little at a time and watch how many people still come in."
+    ],
+    "supplier": [
+      "You need one supplier who trusts you at 40 or better, and only one, so choose who that is and order from them every week. A morning meeting helps too, though it only counts once a week for each of them.",
+      "Rush orders are what's hurting you with the suppliers. Each one costs you more standing than a planned order earns back, so try to settle the week's stock at the Planning Desk."
+    ],
+    "steady": [
+      "Everything on the judge's list looks sound tonight, so this is a good week to pay a little extra on the principal. It saves you interest, and the court notices.",
+      "When the numbers are quiet, spend something on maintenance. Condition slips a little every week whether you're watching it or not, and a worn shop serves fewer people.",
+      "Keep filing the paperwork even though nothing is wrong. The court gives you a little credit for each week you file and takes away twice as much when you forget."
+    ],
+    "streak": [
+      "The missed payment stays on the record until this review is over, so we can't take that one back. What we can do is meet everything else on the list and go in with enough confidence to be forgiven once.",
+      "The court has marked down that late payment, and I won't pretend otherwise. From here on, look at the invoices coming due as well as the loan before you fund an order."
+    ],
+    "profit": [
+      "The judge wants a margin of five percent now, in four of the last six weeks, so breaking even no longer counts. Start with what the marketing and maintenance cost you against what they brought in.",
+      "A supplier who trusts you charges you less for every unit, and that goes straight into the margin. Ordering from the same one or two people each week will do more for you than hunting for a bargain.",
+      "You don't need a bigger week, you need a slightly better one four times. Try the price a few cents higher and see whether anyone minds."
+    ],
+    "confidence": [
+      "The court's confidence has to be at fifty or better on the day. Paying on time and filing every week will get you there, and an evening with me helps a little as well.",
+      "Late supplier invoices cost you confidence now, on top of everything else. If you've signed for credit, treat the due date as seriously as you treat my payment."
+    ],
+    "turnover": [
+      "Your stock is sitting too long. The judge compares what you sell with what you keep on the shelves, so order closer to a week's trade and let the back room empty out.",
+      "It's tempting to order more when it's on credit, but it still has to sell. A full back room hurts your turnover, and the invoice arrives whether or not the stock has gone."
+    ],
+    "principal": [
+      "The court wants the principal at $12,000 or less, and the required payment won't get you there in time. Use the extra principal slider every week, because a steady amount is easier to live with than one enormous one.",
+      "Everything you pay above the required amount comes straight off the principal. You need some left in reserve on the day as well, so look at both numbers before you empty the till into the loan."
+    ],
+    "savings": [
+      "The judge wants $2,500 left over once the last week's plan has been funded. That's measured after your orders and your marketing, so a big order at the final desk can undo it.",
+      "The reserve is whatever you don't allocate at the Planning Desk. Let it build for a few weeks now, and then you won't have to choose between the savings and the loan at the end."
+    ],
+    "earnings": [
+      "Six of the last eight weeks have to end above zero, and breaking even doesn't count anymore. If you're close, look at what you're storing and what's spoiling before you touch the price.",
+      "The court is asking whether this shop could live without us. A small profit nearly every week answers that better than one very good month."
+    ],
+    "trust": [
+      "Court confidence has to be at seventy for this one, which is higher than it's ever asked of you. File every week and pay on time, and come and see me in the evening when you can.",
+      "If your confidence has slipped, look for a late invoice first. Those take a point each time, and people forget about them because they only ever watch the loan."
+    ],
+    "neighbors": [
+      "This one has two halves. Your suppliers have to average sixty between them, and the town has to think as well of you as they do, so look at whichever is lower.",
+      "The average counts all four suppliers, including the ones you hardly order from. A morning meeting is worth two points, and nobody ever minds being visited."
+    ]
+  },
+  "generic": {
+    "distant": [
+      "I keep a folder for every account, and yours is the only one with a drawing of the shop in the front. Your father told me it was for insurance purposes.",
+      "I should say plainly that I work for the bank. It happens that the bank does better if you stay open, so for now we want the same thing."
+    ],
+    "familiar": [
+      "I walked past this morning and the lights were on before seven. I'm not going to tell you to sleep more, because I was up at that hour too.",
+      "My manager asked why I spend so much time on one small loan. I told him that small loans are the ones where time makes a difference."
+    ],
+    "close": [
+      "I have closed eleven shops in my career, and I can still tell you the name on every door. I would very much like not to learn a twelfth.",
+      "When Walter turns up I intend to be polite for about a minute. After that he is going to hear what I think of leaving all this to you."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "Try not to think about the whole $24,000 at once. The court is asking for $250 a week and a set of books that make sense, and that is a much smaller problem.",
+      "Judge Hartwell is fair, but fairness there means the numbers decide. I have never seen a good speech rescue a bad ledger in that courtroom."
+    ],
+    "familiar": [
+      "You've started asking about margin before I bring it up, and I noticed. That habit is worth more to me than one good week.",
+      "The office wants a report on you every Friday. I've begun to look forward to writing it, though I haven't told them so."
+    ],
+    "close": [
+      "Whatever the court decides at the first review, I'll be standing beside you when you hear it. That isn't bank policy, so please don't mention it to the bank.",
+      "I've put my own name to your account at the office. I'm telling you because you've earned the confidence, and I don't mean it as pressure."
+    ]
+  },
+  "crisis": [
+    "Sit down for a minute before you tell me the figures. A bad week can be repaired, but only if you show it to me while it's still one week."
+  ],
+  "hearing": [
+    "The review is at the end of this week. Bring the ledger, answer only what you're asked, and remember that the judge has already read it."
+  ],
+  "ch2": {
+    "distant": [
+      "The first review is behind us, and the file on my desk is lighter for it. The payment is still due every week, so let's not get comfortable.",
+      "I sent the office a copy of the judge's order with no note attached. They can draw their own conclusions."
+    ],
+    "familiar": [
+      "Credit from a supplier is a loan with a friendlier face on it. Use it to smooth out a slow week, and write the due date somewhere you'll see it.",
+      "The first review asked whether the shop could survive. This one asks whether other people should rely on it, and I find that a harder thing to prove."
+    ],
+    "close": [
+      "I had a letter from the home office asking whether we would consider an offer on your loan. I wrote back that it wasn't for sale, and I didn't ask anyone first.",
+      "Your ledger has better handwriting than your father's and fewer jokes in the margins. I miss the jokes a little, but please don't start."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "The office sent me a brochure about growing businesses, and every shop in it is laughing. I have never seen an owner laugh during building work, so I didn't pass it on.",
+      "You're allowed to spend real money now, and I'd be lying if I said that made me relaxed. Show me the week after the purchase before you show me the purchase."
+    ],
+    "familiar": [
+      "An upgrade costs you twice, once on the day and then a little every week for as long as you own it. People plan for the first part and are surprised by the second.",
+      "I've started leaving your file on top of the others. It isn't because it's urgent anymore, it's because I like to end the day on it."
+    ],
+    "close": [
+      "The home office has asked for your file twice this month, and nobody will tell me who wanted it. I've sent them copies, and I'm keeping the originals in my own desk.",
+      "I used to be afraid you'd give up, and now I'm only afraid you'll try to do everything at once. I want you to know what an improvement that is."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "I've been through the exit plan three times and I keep looking for the mistake. There isn't one so far, and I'm trying to get used to the feeling.",
+      "Most of my files end in a box on the bottom shelf. I had to ask a colleague what the form looks like when one ends the other way."
+    ],
+    "familiar": [
+      "Pay down the principal while the weeks are good. I'd rather you were a little bored and nearly free than comfortable and still ours.",
+      "The home office wants to be told about the last hearing before it happens, and not after. They've never asked me for that before, so I said I'd put it in the post."
+    ],
+    "close": [
+      "I telephoned the home office to ask who keeps reading your file, and I was told it was a matter of community relations. I've worked there for years, and I didn't know we had any.",
+      "I used to picture what I'd say to Walter if he walked in. It was a very long speech, and lately I've cut most of it, because you've made some of my points for me."
+    ]
+  }
+}

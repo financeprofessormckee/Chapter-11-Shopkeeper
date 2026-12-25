@@ -1,0 +1,75 @@
+{
+  "speaker": "Rosa Castellan",
+  "generic": {
+    "distant": [
+      "Everything in this warehouse has crossed an ocean, so I will ask you not to lean on it. The crates have been through enough.",
+      "I do not say that my goods are the best. I say where they are from and who packed them, and then I let you open the tin."
+    ],
+    "familiar": [
+      "My mother could tell which hillside a tea came from. I can only tell you the valley, and she reminded me of it for as long as she lived.",
+      "A storm has my pepper sitting in a harbor eleven hundred miles from here. I am quite calm about it, as you can see from the number of times I have mentioned it."
+    ],
+    "close": [
+      "I came to this town with two trunks and a letter of introduction to a man who had moved away. It was your grandfather who read me the address and then carried a trunk.",
+      "I put aside the first tin from every shipment and I drink it by myself. This time I have brought two cups, so sit down."
+    ]
+  },
+  "ch2": {
+    "distant": [
+      "Walter Finch would never buy from me, because he said the town was not ready for cardamom. We shall find out which of us was right.",
+      "A shop under a court is still a shop. I will sell to you for cash, and we can both be polite about it until we know each other."
+    ],
+    "familiar": [
+      "You pay when you say you will, and you ask sensible questions. I have dealt with grand hotels that managed neither.",
+      "Mr. Hartmann warned me that you count everything twice. I believe he meant it as praise, although with him it is difficult to be sure."
+    ],
+    "close": [
+      "When your court is finished with you, there are things I would like to see on your shelves. They need a good room and a patient customer, so there is no hurry.",
+      "I told the judge's clerk that she may write to me about you if she wishes. I have already drafted my answer, and it runs to two pages."
+    ]
+  },
+  "crisis": [
+    "I have lost a whole ship before, and I was still in business on the Monday. Pay what must be paid first, and tell the rest of us the truth."
+  ],
+  "hearing": [
+    "You go before the judge this week, so drink something hot beforehand and speak slowly. People trust a slow voice, even when it is only cold."
+  ],
+  "credit": {
+    "granted": [
+      "Three weeks. I have given less to men with larger shops, but they never asked me where anything came from.",
+      "You may have six weeks, the same as I give my cousin in Lisbon. He is always late, so you have a chance to become my favorite."
+    ],
+    "refused": [
+      "We have only just met, and I do not lend to a person until I know how they behave when it rains. Order from me, and let me find out.",
+      "No, but ask me again. I respect somebody who asks, and I respect them more when they come back with better figures."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "Saffron does not forgive a careless shop. If you buy more than you can sell, you will be sweeping money off the shelf, and it will smell wonderful while you do it.",
+      "I am asked whether this town wants fine things. I believe that about one person in seven does, and that the others would like to be asked."
+    ],
+    "familiar": [
+      "Order a little less than you think you need, and let one customer go home disappointed. That one will tell four friends, and next week you may order for five.",
+      "I have seen shops buy a marble counter before they had anything to put on it. Buy the tea first, because people will drink good tea at a plain table."
+    ],
+    "close": [
+      "Your father came to see me the spring before he went away, and he asked what it would cost to stock one shelf. He wrote the figure on his hand, so I think he meant to come back.",
+      "I have packed one tin for you with my mother's label on it. It is not for sale, and when your court is finished I expect to be invited to open it."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "A ship is most often lost within sight of the harbor, because that is where the crew begins to pack. I would not begin to pack yet.",
+      "My other customers now ask me who supplies the small shop on the corner. I tell them that I do, and I let them wonder what else you have."
+    ],
+    "familiar": [
+      "You pay on the day and you count the tins in front of my driver. He was insulted at first, and now he does the same thing at every other stop.",
+      "When your court is finished you will not need me to be patient. I will be patient all the same, because it has become a habit and I have few good ones."
+    ],
+    "close": [
+      "I have a letter from Walter with his name signed at the bottom, from the year he bought nothing and apologized for it. I keep all my letters, and one never knows which will be useful.",
+      "The tin with my mother's label is still here. I have moved it to the front of the cupboard, which I hope you will understand is a kind of forecast."
+    ]
+  }
+}

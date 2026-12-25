@@ -1,0 +1,15 @@
+{
+  "heading": "Finch & Son is out of Chapter 11",
+  "intro": "Aldous Crane wanted your corner for a parking garage. A shop that failed would have gone to the town for very little, so he spent the year waiting for yours to close. When it didn't, he went looking for a law. He had been telling you so all along.",
+  "quotes": [
+    {"scene": "mayor_ch1", "said": "If it ever gets to be too much for you, come straight to me before you sign anything.",
+      "meant": "A shop sold in a hurry goes cheaply, and he meant to be the first to hear about it."},
+    {"scene": "mayor_ch2", "said": "You focus on keeping that shop of yours afloat. Let me worry about the town's future.",
+      "meant": "The plans for the block were already drawn, and your shop wasn't on them."},
+    {"scene": "mayor_ch3", "said": "I keep telling them that a corner like this is worth far more than anyone paid for it.",
+      "meant": "He was talking about the land. The stakes in the pavement were for the garage."},
+    {"scene": "mayor_ch4", "said": "When you file these papers, whose name goes on the line for the owner? Yours? And how old would you be now?",
+      "meant": "By then he had found his law, and he was checking that it would fit you."}
+  ],
+  "closing": "The sign still says Finch & Son. Your father has offered to repaint it with your name first, and you've told him that it can wait until Friday's order is in."
+}

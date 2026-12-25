@@ -1,0 +1,79 @@
+{
+  "speaker": "Aldous Crane",
+  "generic": {
+    "distant": [
+      "Finch & Son! I've had my eye on this corner since before I was elected. There isn't a better spot in town, and I say so to everyone who'll listen.",
+      "People tell me I plan too far ahead, but somebody has to think about what this street will look like in ten years. I doubt you'd recognize it."
+    ],
+    "familiar": [
+      "Any word from your father? No? Well, you'll tell me the moment you hear, won't you? I like to know how things stand with my neighbors.",
+      "I was looking at the old maps of this street last night. It's remarkable what was here once, and it makes you think about what could be here next."
+    ],
+    "close": [
+      "You remind me of myself at your age, except that I had the sense to know when I was beaten. I mean that as a compliment to your determination, of course.",
+      "I'll always make time for this shop. Of all the buildings on the block, it's the one I think about most."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "It's a great deal to put on someone so young. If the court does decide against you, remember that the town will be there to take the place off your hands.",
+      "Chapter 11, is it? These things usually run their course quite quickly. I wouldn't lie awake over it if I were you."
+    ],
+    "familiar": [
+      "And the shop is in your care now, all on your own? Not a grown-up name on the paperwork anywhere? My goodness, how very responsible of you.",
+      "I asked the clerk when your review was, so that I could be there. I take a personal interest in how it turns out."
+    ],
+    "close": [
+      "Whatever happens at the review, you mustn't blame yourself. Everyone will understand, and a clean start can be the kindest thing for a street like this.",
+      "I've asked the bank to keep me informed about your loan, just as a friend. You shouldn't have to carry news like that by yourself."
+    ]
+  },
+  "crisis": [
+    "I heard you'd had a hard week, and I came as soon as I could. Nobody would think any less of you for letting it go, and I'd make sure it was all handled quickly."
+  ],
+  "hearing": [
+    "The big day is nearly here. I've cleared my whole morning for it, because whichever way it goes, I want to be the first to know."
+  ],
+  "ch2": {
+    "distant": [
+      "Still open! Well, that is a surprise, and I'll have to tell the committee. We had rather expected to be having a different conversation by now.",
+      "I read the judge's order from beginning to end. It's wonderful how much time the law is willing to give a person."
+    ],
+    "familiar": [
+      "Suppliers giving you credit now? How generous of them. I do hope you won't end up owing half the town, since that sort of thing can come down on a person all at once.",
+      "I had lunch with some people from your bank's home office. They're charming, and very open to a practical suggestion."
+    ],
+    "close": [
+      "You know, there's an old statute for almost everything if you're patient enough to read them. I've been doing a good deal of reading this winter.",
+      "I've stopped telling the committee that you'll be gone by spring. I tell them now that we should be ready for whatever happens, and that I'm looking after it."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "Expanding! How ambitious. I always say the more you put into a building, the more there is for everyone to admire, whoever happens to be looking after it.",
+      "Do let me know before any work begins. The town keeps a very careful record of improvements on this street, and I read every page of it myself."
+    ],
+    "familiar": [
+      "You should have been at the planning meeting. Your corner came up several times, and I'm happy to say that everyone agreed on how important it is.",
+      "I admire anyone who spends money on a property at a time like this. Most people would wait to find out whether they were staying."
+    ],
+    "close": [
+      "When you're older you'll find that the law has a place for everything, and that it's only a matter of finding the right page. I've always been a patient reader.",
+      "And your father still hasn't written? What a pity. Somebody ought to be signing for these things, and I do worry that it all falls to a person of your age."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "Nearly at the end, I hear! I've asked for a seat near the front. After all these months I feel I have something of a stake in how it comes out.",
+      "You mustn't mind the notice on the lamppost. The town has to tell people what it might do, and hardly anybody reads as far as the second page."
+    ],
+    "familiar": [
+      "I was so impressed by your exit plan. It's all in your own handwriting, isn't it? I made a point of asking the clerk whether anybody else had signed it.",
+      "I'll confess I expected this to be settled months ago, one way or the other. You've made me go back to the library, and I hadn't been in years."
+    ],
+    "close": [
+      "I've grown fond of this place, I really have. Whatever stands on this corner in the future, I'll make sure there's a little plaque.",
+      "People think a law is dead because nobody has used it for a while. I find they're more like seeds, and you only need the right piece of ground."
+    ]
+  }
+}

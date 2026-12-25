@@ -1,0 +1,36 @@
+{
+  "heading": "The order   /   The courtroom, eleven o'clock",
+  "lines": [
+    {"speaker": "Judge Hartwell", "line": "Please sit down, because I have been holding this pen since yesterday and I would like to use it. The plan is complete. I am signing the order, and Finch & Son is out of Chapter 11."},
+    {"speaker": "Sam", "line": "Can I ask what it was all for? The man with the tape measure said the new plans had a parking garage on our corner. He said there was going to be a little plaque."},
+    {"speaker": "Mr. Okafor", "line": "I was asked to price the demolition, and that was before the town had any right to the place. I took it they were waiting for the shop to close, and they'd got tired of waiting."},
+    {"speaker": "Aldous Crane", "line": "I have only ever wanted what was best for that corner, and I believe you'll all see it in time. Now, if the court will excuse me, I have a committee to speak to."},
+    {"speaker": "Judge Hartwell", "line": "You may go, Mayor Crane, but the library books may not. And I would like a copy of that notebook, Sam, because I know of an office in the capital that is just as fond of dates as you are."},
+    {"speaker": "", "line": "The room empties slowly, since everybody wants to shake your hand on the way out. When it is quiet again your father is still standing by the rail, turning his hat around by the brim."},
+    {
+      "speaker": "Walter Finch",
+      "line": "I haven't any right to ask you for anything. I only wanted to say that I looked in at the window last night, and I've never once seen those shelves look the way you have them.",
+      "choices": [
+        {
+          "label": "I'm glad you're home.",
+          "reply": [
+            {"speaker": "Walter Finch", "line": "So am I. I have a great deal of explaining to do, and I'd like to do it slowly, and somewhere that you can see me."}
+          ]
+        },
+        {
+          "label": "You should have written.",
+          "reply": [
+            {"speaker": "Walter Finch", "line": "I should have, every single week. I haven't got an excuse that would stand up in here, so I'll just be sorry, and I'll be at the shop by seven tomorrow."}
+          ]
+        },
+        {
+          "label": "We order stock on Fridays.",
+          "reply": [
+            {"speaker": "Walter Finch", "line": "I know we do, I ordered on a Friday for twenty-two years. But I'd like you to show me how you go about it, because I gather that one of us has been getting it right."}
+          ]
+        }
+      ]
+    },
+    {"speaker": "Ms. Vasquez", "line": "I've closed eleven shops, and I can tell you the name on every door. I'm very glad that I'll be remembering this one for a different reason. Come along, both of you, it's a weekday and nobody has opened up."}
+  ]
+}

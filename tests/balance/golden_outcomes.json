@@ -1,0 +1,406 @@
+{
+	"Borderline": {
+		"1": [
+			"ch1 w8 Pass $1524 c81",
+			"ch2 w18 Pass $1831 c100",
+			"ch3 w30 Pass with warning $3289 c96",
+			"ch4 w42 Pass with warning $5962 c94"
+		],
+		"101": [
+			"ch1 w8 Partial $1405 c66",
+			"ch2 w18 Pass $2087 c100",
+			"ch3 w30 Pass with warning $2838 c96",
+			"ch4 w42 Pass with warning $3964 c94"
+		],
+		"103": [
+			"ch1 w8 Partial $1462 c66",
+			"ch2 w18 Pass $1508 c100",
+			"ch3 w30 Partial $1938 c87",
+			"ch4 w42 Pass with warning $3861 c96"
+		],
+		"11": [
+			"ch1 w8 Pass $1528 c81",
+			"ch2 w18 Pass with warning $1264 c90",
+			"ch3 w30 Pass with warning $2834 c96",
+			"ch4 w42 Pass with warning $3905 c96"
+		],
+		"19": [
+			"ch1 w8 Pass $1526 c81",
+			"ch2 w18 Insolvent $-2379 c57"
+		],
+		"23": [
+			"ch1 w8 Pass $1653 c81",
+			"ch2 w18 Insolvent $-2090 c66"
+		],
+		"3": [
+			"ch1 w8 Pass $1528 c77",
+			"ch2 w18 Pass with warning $687 c79",
+			"ch3 w23 Insolvent $-2179 c59"
+		],
+		"31": [
+			"ch1 w8 Pass $1529 c81",
+			"ch2 w18 Pass $2263 c100",
+			"ch3 w30 Pass with warning $4471 c96",
+			"ch4 w42 Pass with warning $6052 c96"
+		],
+		"42": [
+			"ch1 w8 Pass $1527 c81",
+			"ch2 w18 Pass $2244 c100",
+			"ch3 w30 Partial $2868 c87",
+			"ch4 w42 Partial $1760 c82",
+			"ch4 w48 Partial $2877 c85",
+			"ch4 w54 Pass with warning $4481 c94"
+		],
+		"47": [
+			"ch1 w8 Pass $1525 c81",
+			"ch2 w18 Pass $2572 c100",
+			"ch3 w30 Pass with warning $3564 c96",
+			"ch4 w42 Pass with warning $4083 c94"
+		],
+		"59": [
+			"ch1 w8 Pass $1526 c79",
+			"ch2 w18 Pass $2624 c100",
+			"ch3 w30 Partial $2892 c87",
+			"ch4 w42 Partial $2919 c85",
+			"ch4 w48 Pass with warning $4216 c94"
+		],
+		"61": [
+			"ch1 w8 Partial $1159 c64",
+			"ch2 w18 Pass with warning $1011 c78",
+			"ch3 w30 Fail $-438 c76",
+			"ch3 w36 Fail $-1350 c49"
+		],
+		"67": [
+			"ch1 w8 Pass $1526 c79",
+			"ch2 w18 Pass with warning $301 c79",
+			"ch3 w21 Insolvent $-1729 c55"
+		],
+		"7": [
+			"ch1 w8 Pass $1526 c81",
+			"ch2 w18 Pass with warning $1590 c95",
+			"ch3 w26 Insolvent $-2290 c65"
+		],
+		"71": [
+			"ch1 w8 Pass $1519 c79",
+			"ch2 w18 Pass with warning $1383 c93",
+			"ch3 w30 Pass with warning $2744 c96",
+			"ch4 w42 Pass with warning $5034 c96"
+		],
+		"73": [
+			"ch1 w8 Partial $1286 c64",
+			"ch2 w18 Pass $1479 c100",
+			"ch3 w30 Partial $1520 c87",
+			"ch4 w42 Fail $239 c79",
+			"ch4 w48 Partial $1799 c82",
+			"ch4 w54 Partial $2252 c85",
+			"ch4 w60 Pass with warning $2874 c94"
+		],
+		"79": [
+			"ch1 w8 Pass $1529 c79",
+			"ch2 w18 Pass $2487 c100",
+			"ch3 w30 Pass with warning $3834 c96",
+			"ch4 w42 Pass with warning $4638 c94"
+		],
+		"83": [
+			"ch1 w8 Pass $1519 c79",
+			"ch2 w18 Pass $1701 c100",
+			"ch3 w30 Partial $1876 c87",
+			"ch4 w42 Partial $3303 c85",
+			"ch4 w48 Fail $1779 c85",
+			"ch4 w54 Partial $2578 c85",
+			"ch4 w60 Pass with warning $3861 c94"
+		],
+		"89": [
+			"ch1 w8 Fail $-509 c42"
+		],
+		"97": [
+			"ch1 w8 Pass $1521 c79",
+			"ch2 w17 Insolvent $-1809 c59"
+		]
+	},
+	"Diligent": {
+		"1": [
+			"ch1 w8 Pass $2513 c88",
+			"ch2 w18 Pass $8443 c100",
+			"ch3 w30 Pass $8866 c100",
+			"ch4 w42 Pass $11981 c100"
+		],
+		"101": [
+			"ch1 w8 Pass $1578 c87",
+			"ch2 w18 Pass $7525 c100",
+			"ch3 w30 Pass $8547 c100",
+			"ch4 w42 Pass $10334 c100"
+		],
+		"103": [
+			"ch1 w8 Pass $2902 c88",
+			"ch2 w18 Pass $9327 c100",
+			"ch3 w30 Pass $8954 c100",
+			"ch4 w42 Pass $12361 c100"
+		],
+		"11": [
+			"ch1 w8 Pass $2607 c88",
+			"ch2 w18 Pass $7571 c100",
+			"ch3 w30 Pass $8521 c100",
+			"ch4 w42 Pass $11124 c100"
+		],
+		"19": [
+			"ch1 w8 Pass $2530 c88",
+			"ch2 w18 Pass $7682 c100",
+			"ch3 w30 Pass $10219 c100",
+			"ch4 w42 Pass $13537 c100"
+		],
+		"23": [
+			"ch1 w8 Pass $2969 c88",
+			"ch2 w18 Pass $9204 c100",
+			"ch3 w30 Pass $9240 c100",
+			"ch4 w42 Pass $12741 c100"
+		],
+		"3": [
+			"ch1 w8 Pass $2208 c87",
+			"ch2 w18 Pass $5394 c100",
+			"ch3 w30 Pass $7868 c100",
+			"ch4 w42 Pass $10038 c100"
+		],
+		"31": [
+			"ch1 w8 Pass $2739 c88",
+			"ch2 w18 Pass $9317 c100",
+			"ch3 w30 Pass $9943 c100",
+			"ch4 w42 Pass $13126 c100"
+		],
+		"42": [
+			"ch1 w8 Pass $1679 c87",
+			"ch2 w18 Pass $7114 c100",
+			"ch3 w30 Pass $8379 c100",
+			"ch4 w42 Pass $10898 c100"
+		],
+		"47": [
+			"ch1 w8 Pass $2644 c88",
+			"ch2 w18 Pass $10320 c100",
+			"ch3 w30 Pass $9288 c100",
+			"ch4 w42 Pass $12350 c100"
+		],
+		"59": [
+			"ch1 w8 Pass $2829 c86",
+			"ch2 w18 Pass $9084 c100",
+			"ch3 w30 Pass $9328 c100",
+			"ch4 w42 Pass $12255 c100"
+		],
+		"61": [
+			"ch1 w8 Pass $2216 c87",
+			"ch2 w18 Pass $7030 c100",
+			"ch3 w30 Pass $6566 c100",
+			"ch4 w42 Pass $9451 c100"
+		],
+		"67": [
+			"ch1 w8 Pass $2461 c86",
+			"ch2 w18 Pass $7062 c100",
+			"ch3 w30 Pass $8625 c100",
+			"ch4 w42 Pass $9939 c100"
+		],
+		"7": [
+			"ch1 w8 Pass $2698 c88",
+			"ch2 w18 Pass $9235 c100",
+			"ch3 w30 Pass $7869 c100",
+			"ch4 w42 Pass $9912 c100"
+		],
+		"71": [
+			"ch1 w8 Pass $1960 c87",
+			"ch2 w18 Pass $8134 c100",
+			"ch3 w30 Pass $8296 c100",
+			"ch4 w42 Pass $10943 c100"
+		],
+		"73": [
+			"ch1 w8 Pass $2522 c86",
+			"ch2 w18 Pass $8894 c100",
+			"ch3 w30 Pass $9122 c100",
+			"ch4 w42 Pass $12283 c100"
+		],
+		"79": [
+			"ch1 w8 Pass $2669 c86",
+			"ch2 w18 Pass $9352 c100",
+			"ch3 w30 Pass $9125 c100",
+			"ch4 w42 Pass $11614 c100"
+		],
+		"83": [
+			"ch1 w8 Pass $1724 c87",
+			"ch2 w18 Pass $7364 c100",
+			"ch3 w30 Pass $6587 c100",
+			"ch4 w42 Pass $9527 c100"
+		],
+		"89": [
+			"ch1 w8 Pass with warning $941 c69",
+			"ch2 w18 Pass $7000 c100",
+			"ch3 w30 Pass $6698 c100",
+			"ch4 w42 Pass $8941 c100"
+		],
+		"97": [
+			"ch1 w8 Pass $3334 c86",
+			"ch2 w18 Pass $8410 c100",
+			"ch3 w30 Pass $7617 c100",
+			"ch4 w42 Pass $10259 c100"
+		]
+	},
+	"Extractive": {
+		"1": [
+			"ch1 w8 Pass $2804 c54",
+			"ch2 w18 Partial $706 c46",
+			"ch3 w23 Insolvent $-2145 c10"
+		],
+		"101": [
+			"ch1 w8 Pass $1858 c53",
+			"ch2 w18 Fail $-567 c11",
+			"ch2 w20 Insolvent $-2247 c0"
+		],
+		"103": [
+			"ch1 w8 Pass $2901 c54",
+			"ch2 w18 Fail $740 c33",
+			"ch2 w22 Insolvent $-2226 c0"
+		],
+		"11": [
+			"ch1 w8 Pass $2819 c52",
+			"ch2 w18 Fail $797 c31",
+			"ch2 w23 Insolvent $-2086 c0"
+		],
+		"19": [
+			"ch1 w8 Pass $2805 c52",
+			"ch2 w18 Fail $565 c25",
+			"ch2 w22 Insolvent $-2171 c0"
+		],
+		"23": [
+			"ch1 w8 Pass $3110 c52",
+			"ch2 w18 Fail $980 c28",
+			"ch2 w23 Insolvent $-2418 c0"
+		],
+		"3": [
+			"ch1 w8 Pass $2398 c51",
+			"ch2 w18 Fail $-747 c18",
+			"ch2 w20 Insolvent $-2307 c0"
+		],
+		"31": [
+			"ch1 w8 Pass $2908 c52",
+			"ch2 w18 Fail $706 c22",
+			"ch2 w22 Insolvent $-2208 c0"
+		],
+		"42": [
+			"ch1 w8 Pass $1928 c53",
+			"ch2 w18 Fail $598 c33",
+			"ch2 w22 Insolvent $-2231 c0"
+		],
+		"47": [
+			"ch1 w8 Pass $2919 c52",
+			"ch2 w18 Fail $922 c34",
+			"ch2 w23 Insolvent $-2335 c0"
+		],
+		"59": [
+			"ch1 w8 Pass $3236 c52",
+			"ch2 w18 Fail $1264 c34",
+			"ch2 w23 Insolvent $-1651 c0"
+		],
+		"61": [
+			"ch1 w8 Pass $2521 c53",
+			"ch2 w18 Fail $693 c33",
+			"ch2 w22 Insolvent $-2188 c0"
+		],
+		"67": [
+			"ch1 w8 Pass $2743 c52",
+			"ch2 w18 Fail $1492 c34",
+			"ch2 w24 Insolvent $-2284 c0"
+		],
+		"7": [
+			"ch1 w8 Pass $2865 c52",
+			"ch2 w18 Fail $1087 c33",
+			"ch2 w23 Insolvent $-2300 c0"
+		],
+		"71": [
+			"ch1 w8 Pass $2087 c53",
+			"ch2 w18 Fail $-48 c23",
+			"ch2 w20 Insolvent $-1608 c2"
+		],
+		"73": [
+			"ch1 w8 Pass $2758 c52",
+			"ch2 w18 Fail $1164 c34",
+			"ch2 w23 Insolvent $-1800 c0"
+		],
+		"79": [
+			"ch1 w8 Pass $2849 c52",
+			"ch2 w18 Fail $27 c21",
+			"ch2 w21 Insolvent $-2297 c0"
+		],
+		"83": [
+			"ch1 w8 Pass $1842 c53",
+			"ch2 w18 Insolvent $-2535 c0"
+		],
+		"89": [
+			"ch1 w8 Partial $647 c36",
+			"ch2 w18 Fail $-553 c0",
+			"ch2 w20 Insolvent $-2113 c0"
+		],
+		"97": [
+			"ch1 w8 Pass $3724 c52",
+			"ch2 w18 Fail $1018 c30",
+			"ch2 w23 Insolvent $-2154 c0"
+		]
+	},
+	"Negligent": {
+		"1": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"101": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"103": [
+			"ch1 w8 Fail $-3120 c0"
+		],
+		"11": [
+			"ch1 w8 Fail $-3060 c0"
+		],
+		"19": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"23": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"3": [
+			"ch1 w8 Fail $-3180 c0"
+		],
+		"31": [
+			"ch1 w8 Fail $-3000 c0"
+		],
+		"42": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"47": [
+			"ch1 w8 Fail $-3060 c0"
+		],
+		"59": [
+			"ch1 w8 Fail $-3000 c0"
+		],
+		"61": [
+			"ch1 w8 Fail $-3120 c0"
+		],
+		"67": [
+			"ch1 w8 Fail $-3060 c0"
+		],
+		"7": [
+			"ch1 w8 Fail $-3060 c0"
+		],
+		"71": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"73": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"79": [
+			"ch1 w8 Fail $-3120 c0"
+		],
+		"83": [
+			"ch1 w8 Fail $-2940 c0"
+		],
+		"89": [
+			"ch1 w8 Fail $-3060 c0"
+		],
+		"97": [
+			"ch1 w8 Fail $-2940 c0"
+		]
+	}
+}

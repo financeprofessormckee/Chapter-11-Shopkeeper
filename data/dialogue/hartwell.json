@@ -1,0 +1,137 @@
+{
+  "speaker": "Judge Hartwell",
+  "generic": {
+    "distant": [
+      "You may say good evening to me, and I may say it back. Anything beyond that which touches your case belongs in the courtroom, where someone is writing it down.",
+      "I walk here because it is quiet and because nobody hands me documents. I would be grateful if you did not become the first."
+    ],
+    "familiar": [
+      "I have grown tomatoes for nineteen years and I still lose half of them to the same snail. I mention it because it is a subject on which I have no authority at all.",
+      "People assume I dislike being argued with. I dislike being argued with badly, and those two things feel quite different from the bench."
+    ],
+    "close": [
+      "My mother ran a haberdashery until I was twelve. It is a matter of public record that it failed, and I have always read ledgers carefully since.",
+      "I enjoy these evenings, and I want you to understand that they will count for nothing in court. You would think less of me if they did."
+    ]
+  },
+  "ch1": {
+    "distant": [
+      "Your review is on the calendar and I will not discuss it here. The requirements are on your scorecard, and I have no others that I am keeping to myself.",
+      "If you have come to ask how the case is going, the answer is in your own ledger. You have seen it more recently than I have."
+    ],
+    "familiar": [
+      "I can speak about the law in general. In general, a court would much rather keep a business open than sell its shelves, provided the business lets it.",
+      "Most people prepare a speech for their first review. I have never written down a word of one, though I do write down the figures."
+    ],
+    "close": [
+      "I am sometimes asked whether I hope a particular shop succeeds. I am allowed to hope, so long as I put it down before I pick up the file.",
+      "You have not once tried to tell me about your week, and I have noticed the effort. It is a courtesy that lawyers of thirty years' standing do not always manage."
+    ]
+  },
+  "crisis": [
+    "You look tired, and I am not permitted to ask why. I can say that the bench beside me is public property and that you are welcome to sit on it."
+  ],
+  "hearing": [
+    "I will see you in court this week, so tonight I am going to talk about snails or say nothing. You may choose."
+  ],
+  "ch2": {
+    "distant": [
+      "I have said what I had to say about your first review, and it is all in the order. I believe the clerk sent you two copies, since she sends everyone two.",
+      "One review is behind you, so I will allow myself to say that it was a pleasure to read a ledger in legible handwriting."
+    ],
+    "familiar": [
+      "I am told that the word credit comes from the Latin for belief. I offer it as a point of language and as nothing else.",
+      "The snail and I have reached a settlement. It takes the lower leaves, and in return I have stopped pretending that I can find it."
+    ],
+    "close": [
+      "People bring me their worst year and ask me to be quick about it. It is a pleasure, now and then, to sit with someone who is only passing the time.",
+      "I once ruled against a man who sent me a card every winter afterwards to say how he was getting on. I kept them all, though I could not answer a single one."
+    ]
+  },
+  "conference": {
+    "upgrade": [
+      "This review asks whether the shop can invest and remain sound, and so far I see no investment. I am not telling you to hurry, but I would like you to look at the calendar.",
+      "No upgrade has been completed yet. The court does not reward caution for its own sake, and I would be sorry to see a plan for growth that contained none."
+    ],
+    "surplus": [
+      "The margin has gone below zero more often than I would like. If that is the price of the improvements, then the shop has to begin earning it back.",
+      "I have read the weekly statements. A larger shop with a smaller profit is a common sight in this courtroom, and I would prefer not to add yours to the list."
+    ],
+    "coverage": [
+      "The shop earns enough to make its payment, or nearly enough, and the court is asking for a little more than that. A margin of safety is what keeps one bad week from becoming a hearing.",
+      "I look at what you earn beside what you owe, and at present the two are too close together. I would like to see some daylight between them before the review."
+    ],
+    "funds": [
+      "The improvements may be very good, but I cannot find much cash behind them. A shop needs something in the till for the week when nothing goes to plan.",
+      "I note that the cash on hand is below what this review requires. Money that has been turned into fixtures is difficult to turn back again."
+    ],
+    "streak": [
+      "This is a status conference, and it will be short. I see a missed payment in this review period, and I would like to be told that there will not be another.",
+      "I have the payment record in front of me and there is a gap in it. The court can read a gap, so please do not leave it to guess at the reason."
+    ],
+    "profit": [
+      "I have looked at your margins. The shop is trading, but it is not yet earning what this review requires, and there is still time to correct that.",
+      "The margin has not reached five percent often enough. I mention it now because I would rather say it here than at the hearing."
+    ],
+    "confidence": [
+      "The court does not yet have the confidence in this shop that the review calls for. It is earned by filings and payments, and I am aware that both are dull.",
+      "I would like to have more faith in these books than I do today. Regular filings would help me with that a good deal more than an explanation would."
+    ],
+    "turnover": [
+      "You are holding more stock than you sell. A court wonders about full shelves, because they often turn out to be debts that have been neatly stacked.",
+      "The inventory is moving slowly. I would ask you to consider whether the last few orders were made for your customers or for your own peace of mind."
+    ],
+    "steady": [
+      "This is a status conference. I have no concerns to raise about the figures, which leaves us several minutes that I propose to give back to you.",
+      "The books are in order and the requirements are being met. I will see you at the review, and I hope to be as brief then as I am now."
+    ],
+    "principal": [
+      "The debt is still above the figure at which I could release this case. I would ask you to consider what each good week might do about that.",
+      "I have compared the principal with the calendar, and the calendar is presently ahead. There is still time for that to change."
+    ],
+    "savings": [
+      "A shop that leaves this court must be able to stand a bad month without returning to it. I do not yet see the reserve that would allow that.",
+      "I note that very little is left once each week's plan has been funded. The court calls this a reserve, and my mother called it the biscuit tin, and either will do."
+    ],
+    "earnings": [
+      "I am looking for profit in most weeks, and I have not found it in enough of them. The question before us is whether this shop can live on what it earns.",
+      "The recent weeks have been uneven. I can release a business that is modest, but I would hesitate to release one that is unpredictable."
+    ],
+    "trust": [
+      "This is the last list I intend to give you, and it asks for more confidence than the others did. I would like the filings to give me a reason.",
+      "I had hoped by now to be reading these reports with less care. Please help me to become a little lazier before the review."
+    ],
+    "neighbors": [
+      "A plan can satisfy the court and still leave a shop without friends. I would like to see better standing with your suppliers and with the town before I sign anything.",
+      "I have asked how your suppliers and your customers regard this shop, and the answers are not yet as warm as I would wish. The bank is not the only party with an interest here."
+    ]
+  },
+  "ch3": {
+    "distant": [
+      "I am often asked to approve growth and seldom asked to approve repairs. I find that the second request tells me more about the person making it.",
+      "The town has more survey stakes in it than it had last month. I stepped over three on my way here, and I make no comment beyond the fact that I noticed."
+    ],
+    "familiar": [
+      "I built a second bed for the tomatoes, on the theory that it would mean more tomatoes. It has meant more snails, and I am told that this is a common result.",
+      "A word like constraint sounds unfriendly, but I have always been fond of it. A trellis is a constraint, and nothing in my garden stands up without one."
+    ],
+    "close": [
+      "My mother bought a second window for the haberdashery and dressed it beautifully. I have her account books, and I can show you the week in which it became too much.",
+      "Someone wrote to ask me how a certain old statute should be read. I replied that I read statutes in court, with both sides present, and I have thought about the letter since."
+    ]
+  },
+  "ch4": {
+    "distant": [
+      "I am often thanked at the end of a case and seldom at the beginning. I have learned to wait until the last page is signed before I accept it.",
+      "The town clerk has borrowed four volumes from the court library and has not said why. I have asked for them back by the end of the month."
+    ],
+    "familiar": [
+      "I pulled the last of the beans this week. There is a moment when a plant no longer needs the pole, and I am always a little late in noticing it.",
+      "People suppose that a judge decides what is fair. I am only permitted to decide what is written, and I would sleep better if the two were always the same."
+    ],
+    "close": [
+      "My mother kept the last receipt from the haberdashery in her purse until she died. I would like you to have a better sort of paper to carry about.",
+      "I have read every page of your file, including the ones that nobody expected me to read. It is a good file, and I would be sorry to see anything unusual added to it."
+    ]
+  }
+}

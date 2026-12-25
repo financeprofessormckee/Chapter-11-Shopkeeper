@@ -1,0 +1,99 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.08, 0.15, 0.16, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = 42.0
+offset_right = -64.0
+offset_bottom = -42.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.53, 1)
+theme_override_font_sizes/font_size = 34
+text = "Finch & Son   /   Shop ledger"
+
+[node name="Header" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="DateLabel" type="Label" parent="VBoxContainer/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 28
+
+[node name="PhaseButton" type="Button" parent="VBoxContainer/Header"]
+custom_minimum_size = Vector2(310, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+
+[node name="Calendar" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="ActionPanel" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="SlotLabel" type="Label" parent="VBoxContainer/ActionPanel"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+
+[node name="Actions" type="HBoxContainer" parent="VBoxContainer/ActionPanel"]
+layout_mode = 2
+
+[node name="Tabs" type="TabContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="Summary" type="MarginContainer" parent="VBoxContainer/Tabs"]
+layout_mode = 2
+theme_override_constants/margin_left = 36
+theme_override_constants/margin_top = 28
+theme_override_constants/margin_right = 36
+theme_override_constants/margin_bottom = 28
+
+[node name="Columns" type="HBoxContainer" parent="VBoxContainer/Tabs/Summary"]
+layout_mode = 2
+theme_override_constants/separation = 48
+
+[node name="Statement" type="VBoxContainer" parent="VBoxContainer/Tabs/Summary/Columns"]
+size_flags_horizontal = 3
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="SummaryLabel" type="Label" parent="VBoxContainer/Tabs/Summary/Columns/Statement"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(1, 0.82, 0.53, 1)
+
+[node name="Rows" type="GridContainer" parent="VBoxContainer/Tabs/Summary/Columns/Statement"]
+layout_mode = 2
+columns = 2
+theme_override_constants/v_separation = 5
+
+[node name="Desk" type="VBoxContainer" parent="VBoxContainer/Tabs/Summary/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10

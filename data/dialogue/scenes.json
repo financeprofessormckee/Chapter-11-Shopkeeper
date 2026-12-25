@@ -1,0 +1,350 @@
+{
+  "ch1_opening": [
+    {"speaker": "Ms. Vasquez", "line": "Thank you for opening early. I'm Ms. Vasquez, and I handle your father's loan at the bank. Since nobody has heard from Walter, I'm afraid that means I now handle it with you."},
+    {"speaker": "Ms. Vasquez", "line": "Finch & Son is in Chapter 11, which is better news than it sounds. The court has approved a plan that lets the shop keep trading while it pays down what it owes, so our job is to prove the plan works."},
+    {"speaker": "Ms. Vasquez", "line": "The debt is $24,000 and the payment is $250 every week. It comes out before anything else when you open a new week, so please count it as money you never had."},
+    {
+      "speaker": "Ms. Vasquez",
+      "line": "In eight weeks Judge Hartwell will go through your books in open court. Before I leave you to it, is there anything you want me to go over?",
+      "choices": [
+        {
+          "label": "What will the judge check?",
+          "reply": [
+            {"speaker": "Ms. Vasquez", "line": "Four things, and they're all on the Chapter tab: a margin that isn't negative in three of the last four weeks, $1,500 in cash, no missed payments in those four weeks, and one supplier who rates you 40 or better."},
+            {"speaker": "Ms. Vasquez", "line": "The judge uses the same list you can see, so nothing on hearing day should surprise you if you look at it every week."}
+          ]
+        },
+        {
+          "label": "What if we fall short?",
+          "reply": [
+            {"speaker": "Ms. Vasquez", "line": "Miss one requirement and you'll probably be on probation with a larger payment. Miss two and the judge can close the shop, unless the court has enough confidence in you to forgive one of them."},
+            {"speaker": "Ms. Vasquez", "line": "That confidence builds slowly, mostly through payments made on time and paperwork filed every week, and it falls a good deal faster than it builds."}
+          ]
+        },
+        {
+          "label": "I'm ready to open.",
+          "reply": []
+        }
+      ]
+    },
+    {"speaker": "Ms. Vasquez", "line": "Then I'll let you get the door. File the court paperwork one morning this week, order stock on Friday for the week after, and come and see me some evening if the numbers stop making sense."}
+  ],
+  "ch1_hearing_pass": [
+    {"speaker": "Judge Hartwell", "line": "This is the first review in the matter of Finch & Son. I have read all eight weeks of the ledger, including the weeks I expect you would rather I had skimmed."},
+    {"speaker": "Judge Hartwell", "line": "The court set four requirements and the shop has met every one of them. I find that the business can operate, which eight weeks ago was an open question."},
+    {"speaker": "Judge Hartwell", "line": "The plan continues on its present terms. I will expect the next set of books to be as easy to read as these were."},
+    {"speaker": "Ms. Vasquez", "line": "That went as well as a first review can go. Enjoy it tonight, because the next payment is still due when you open the week."}
+  ],
+  "ch1_hearing_pass_with_warning": [
+    {"speaker": "Judge Hartwell", "line": "This is the first review in the matter of Finch & Son. I have the ledger here, and one of the four requirements has not been met."},
+    {"speaker": "Judge Hartwell", "line": "Ordinarily that would mean probation. However, this shop has paid and filed in a way that gives the court reason to trust it, and I am prepared to rely on that once."},
+    {"speaker": "Judge Hartwell", "line": "The plan continues on its present terms with a warning on the record. The good faith you built has been spent on today's result, so you will need to earn it again."},
+    {"speaker": "Ms. Vasquez", "line": "Your record carried you through that one. Let's fix the requirement we missed before anyone has to ask about it a second time."}
+  ],
+  "ch1_hearing_partial": [
+    {"speaker": "Judge Hartwell", "line": "This is the first review in the matter of Finch & Son. The ledger is complete, and it does not show everything the court asked for."},
+    {"speaker": "Judge Hartwell", "line": "I see a business that may survive but has not yet shown that it will. That is not enough to close it, and it is not enough to leave the terms alone."},
+    {"speaker": "Judge Hartwell", "line": "The shop will continue on probation, and the required payment rises by a quarter. Treat the increase as the price of the court's doubt, because it can be removed at a later review."},
+    {"speaker": "Ms. Vasquez", "line": "We're still open, and that is what matters this morning. The new payment is $312.50 a week, so we should look at your next plan together before you fund it."}
+  ],
+  "ch1_hearing_fail": [
+    {"speaker": "Judge Hartwell", "line": "This is the first review in the matter of Finch & Son. I have looked through these books for a reason to continue the plan, and I went through them twice."},
+    {"speaker": "Judge Hartwell", "line": "Too many of the requirements were missed. If I let the shop trade on, the debt would grow and the people it owes would recover less than they can today."},
+    {"speaker": "Judge Hartwell", "line": "The case is converted to Chapter 7 and the shop will be sold to pay its creditors. I know who has been standing behind that counter, and I am sorry that I cannot weigh it."},
+    {"speaker": "Ms. Vasquez", "line": "You kept the doors open longer than most people would have. I'll handle the bank's side of this, so please go home and leave the keys with me."}
+  ],
+  "ch1_praise": [
+    {"speaker": "Judge Hartwell", "line": "I note that revenue in the second month ran ahead of the first, which tells me the trade is moving in the right direction."},
+    {"speaker": "Judge Hartwell", "line": "I also note that the shop has held on to its customers. People do not usually keep walking into a store they expect to close."},
+    {"speaker": "Judge Hartwell", "line": "The premises have been kept in reasonable order. Repairs are often the first thing a business in trouble stops paying for, so the court notices when they are made."}
+  ],
+  "mayor_ch1": [
+    {"speaker": "", "line": "A group in good coats has stopped across the street with a clipboard and a long tape measure. The Mayor waves and comes over."},
+    {"speaker": "Aldous Crane", "line": "Don't mind us, we're only walking the block. So much potential here, and I'd hate to see it wasted."},
+    {"speaker": "Aldous Crane", "line": "If it ever gets to be too much for you, come straight to me before you sign anything. I'd see to it personally that the place was put to good use."}
+  ],
+  "mayor_ch2": [
+    {"speaker": "Aldous Crane", "line": "There you are, still open and still busy. I tell the committee every month that nobody expected you to last this long."},
+    {"speaker": "Aldous Crane", "line": "You focus on keeping that shop of yours afloat. Let me worry about the town's future."}
+  ],
+  "mayor_ch3": [
+    {"speaker": "", "line": "The development committee is back, and this time there is a surveyor with them. One of the stakes is on your side of the pavement."},
+    {"speaker": "Aldous Crane", "line": "You've done wonders with the place. I keep telling them that a corner like this is worth far more than anyone paid for it."},
+    {"speaker": "Aldous Crane", "line": "Pay no attention to the stakes, they're a formality. We like to know exactly where everything stands."}
+  ],
+  "ch2_opening": [
+    {"speaker": "Ms. Vasquez", "line": "The next review is in ten weeks, and Judge Hartwell has written a new list. The court knows you can keep the doors open, so now it wants to know whether anyone else believes in you."},
+    {"speaker": "Ms. Vasquez", "line": "The margin has to reach five percent in four of the last six weeks, every payment has to be on time, the stock has to keep moving, and the court's confidence has to be at fifty or more on the day."},
+    {"speaker": "Ms. Vasquez", "line": "You also have two more suppliers willing to deal with you, Rosa Castellan and Cass Pennywhistle. And Otto Hartmann is waiting by the door, because he says this next part is his to explain."},
+    {
+      "speaker": "Otto Hartmann",
+      "line": "Until now you paid before the truck left. If you order from a supplier steadily and the court thinks well of you, you can come round one afternoon and ask for credit, which means the goods come now and the bill comes later.",
+      "choices": [
+        {
+          "label": "How much later?",
+          "reply": [
+            {"speaker": "Otto Hartmann", "line": "Three weeks at first, and six if we get to know each other very well. The bill is taken when you open the week it falls due, right after the bank has had its share."}
+          ]
+        },
+        {
+          "label": "What if I can't pay?",
+          "reply": [
+            {"speaker": "Otto Hartmann", "line": "Then you lose some of my trust and some of the judge's, every week until it's settled. And while you owe me a late bill, you pay cash for the next order like everybody else."}
+          ]
+        },
+        {
+          "label": "That sounds fair.",
+          "reply": []
+        }
+      ]
+    },
+    {"speaker": "Otto Hartmann", "line": "It is still your money that pays for it in the end. I have seen people forget that, and they were not stupid people."}
+  ],
+  "ch2_abernathy": [
+    {"speaker": "", "line": "Mrs. Abernathy has brought a friend from her card table and is showing her the shelves as though she had stocked them."},
+    {"speaker": "Mrs. Abernathy", "line": "This is the shop I was telling you about, and this is the young person who runs it. I've known the family for sixty years, so I consider myself a sort of reference."}
+  ],
+  "ch2_sam": [
+    {"speaker": "", "line": "Sam comes in after school, holds the door for a delivery, and then stays to read the labels on the crates."},
+    {"speaker": "Sam", "line": "My teacher said a shop is mostly a bunch of people deciding to trust each other. I said it was mostly boxes, but I've been thinking about it, and she might be right."}
+  ],
+  "ch2_okafor": [
+    {"speaker": "", "line": "Mr. Okafor puts his lunch on the counter and looks up at the corner of the ceiling, which he has been watching for some time."},
+    {"speaker": "Mr. Okafor", "line": "I've got a new crew starting on Monday, and I told them this is where we eat. That's seven people who will be annoyed with me if you close, so I'd take it as a favor if you didn't."}
+  ],
+  "ch2_hearing_pass": [
+    {"speaker": "Judge Hartwell", "line": "This is the second review in the matter of Finch & Son. I have the ledger, the payment record and a number of letters that I did not ask for."},
+    {"speaker": "Judge Hartwell", "line": "The margins are sound, the payments were made on time and the stock is moving. The people who deal with this shop appear to rely on it, and the court is content to do the same."},
+    {"speaker": "Judge Hartwell", "line": "The plan continues at $250 a week, and any earlier penalty is lifted. That will be all for today, and I thank you for a tidy set of books."},
+    {"speaker": "Ms. Vasquez", "line": "I brought four pages of notes in case the judge pressed us on the margins. I'm going to keep them, because it's nice to have been wrong."}
+  ],
+  "ch2_hearing_pass_with_warning": [
+    {"speaker": "Judge Hartwell", "line": "This is the second review in the matter of Finch & Son. One requirement has not been met, and I expect you already know which."},
+    {"speaker": "Judge Hartwell", "line": "The rest of the record is good, and the court's confidence in this shop is high enough to carry the difference. I am choosing to use it for that purpose."},
+    {"speaker": "Judge Hartwell", "line": "The plan continues at $250 a week with a warning on the record. I would not count on the same allowance at the next review."},
+    {"speaker": "Ms. Vasquez", "line": "We passed, and we used up some goodwill to do it. I'd like to spend the next few weeks putting it back."}
+  ],
+  "ch2_hearing_partial": [
+    {"speaker": "Judge Hartwell", "line": "This is the second review in the matter of Finch & Son. The court asked whether this shop could be relied upon, and the answer I have is that it usually can."},
+    {"speaker": "Judge Hartwell", "line": "Usually is not the standard. I will let the plan go forward, but I am not willing to let it go forward on the ordinary terms."},
+    {"speaker": "Judge Hartwell", "line": "The required payment is set at $312.50 a week, on probation, until a later review gives me reason to lower it."},
+    {"speaker": "Ms. Vasquez", "line": "It could have been a good deal worse. Let's work out where the extra $62.50 comes from before the week opens, and not after."}
+  ],
+  "ch2_hearing_fail": [
+    {"speaker": "Judge Hartwell", "line": "This is the second review in the matter of Finch & Son, and I am sorry to say that it has not gone well. The requirements were clear and too many of them were missed."},
+    {"speaker": "Judge Hartwell", "line": "I am not closing the shop today, because the first review showed that it can be run properly. I am raising the required payment to $375 a week so that the creditors do not carry the risk alone."},
+    {"speaker": "Judge Hartwell", "line": "You will be back here in six weeks to answer the same requirements. If they are not met on that occasion, I will convert the case."},
+    {"speaker": "Ms. Vasquez", "line": "Six weeks is enough if we start tonight. Bring me the ledger, and don't tidy it up for me first."}
+  ],
+  "ch2_hearing_liquidation": [
+    {"speaker": "Judge Hartwell", "line": "Six weeks ago I told this shop what would happen if the requirements were missed again. I have gone through the books hoping that I would not have to repeat it."},
+    {"speaker": "Judge Hartwell", "line": "They have been missed again. I believe that you worked for this, but the court cannot ask creditors to wait on effort alone."},
+    {"speaker": "Judge Hartwell", "line": "The case is converted to Chapter 7, and Finch & Son will be closed and sold. The clerk will explain what happens to the keys."},
+    {"speaker": "Ms. Vasquez", "line": "Come and sit down in the hall for a while. There's nothing that needs signing in the next ten minutes, whatever anyone tells you."}
+  ],
+  "ch2_insolvent": [
+    {"speaker": "Judge Hartwell", "line": "I have called this hearing early. The shop's cash has been below zero for three weeks running, and the plan does not allow me to wait for a fourth."},
+    {"speaker": "Judge Hartwell", "line": "A business may owe money and continue, but it cannot continue on money that it does not have. The case is converted to Chapter 7."},
+    {"speaker": "Ms. Vasquez", "line": "I should have made you show me the till sooner, and I'm sorry that I didn't. Go home, and let me talk to the suppliers."}
+  ],
+  "ch2_praise": [
+    {"speaker": "Judge Hartwell", "line": "Two suppliers have been willing to ship to this shop before being paid. They know the business better than I do, so I give that some weight."},
+    {"speaker": "Judge Hartwell", "line": "The shop's reputation in town has also improved. I do not take evidence from gossip, but I am unable to avoid hearing it."},
+    {"speaker": "Judge Hartwell", "line": "I see that a reserve has been kept in hand after the week's bills were funded. Very few businesses in this courtroom can say so."}
+  ],
+  "ch3_opening": [
+    {"speaker": "Ms. Vasquez", "line": "I have the new list, and for once it asks you to spend money. The court will let you improve the shop now, and in twelve weeks the judge will want to know whether you did it without breaking anything."},
+    {"speaker": "Ms. Vasquez", "line": "There are three upgrades on the Expansion tab, and they have to be done in order. You need at least one of them finished, five weeks out of eight without a loss, $1,500 in cash, and debt coverage of 1.2."},
+    {
+      "speaker": "Ms. Vasquez",
+      "line": "I've watched careful people go wrong at exactly this point, so I'd like to be sure we understand each other. What should I go over?",
+      "choices": [
+        {
+          "label": "What is debt coverage?",
+          "reply": [
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "Take what the shop earned in a week, before the loan, and divide it by the payment you owe. At 1.0 you earn just enough to pay us, and one rainy week puts you behind."
+            },
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "The court wants 1.2 on average over eight weeks. On a payment of $250 that means earning $300, and the extra $50 is what lets both of us sleep."
+            }
+          ]
+        },
+        {
+          "label": "What does an upgrade cost?",
+          "reply": [
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "There's the price, which you pay once at the Planning Desk. Then the upkeep goes up every week for good, and the shop wears a little faster, so it needs more maintenance than it did before."
+            },
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "That second part is the one that closes shops. Please don't buy the next upgrade until the last one feels ordinary."
+            }
+          ]
+        },
+        {
+          "label": "I'll be careful.",
+          "reply": []
+        }
+      ]
+    },
+    {"speaker": "Ms. Vasquez", "line": "Mrs. Castellan has offered to put some of her imports on your shelves as well, once enough people in town think well of you. They earn more than flour does and they spoil a good deal faster."}
+  ],
+  "ch3_castellan": [
+    {"speaker": "", "line": "Rosa Castellan sets a small wooden box on the counter, turns it so that the label faces the door, and steps back to see how it looks from there."},
+    {"speaker": "Rosa Castellan", "line": "When your reputation reaches sixty, you may order from me for this shelf. I will not send my goods to a shop that people only visit because it is near."},
+    {"speaker": "Rosa Castellan", "line": "Begin with a small order. What you do not sell will not wait for you the way that flour does."}
+  ],
+  "ch3_okafor": [
+    {"speaker": "", "line": "Mr. Okafor finishes his sandwich, folds the paper into his pocket, and knocks twice on the wall behind the counter with his knuckles."},
+    {"speaker": "Mr. Okafor", "line": "This wall will hold whatever you decide to do. I'd only ask that you keep looking after the shop you have while you're busy planning the next one, because I've seen people forget."}
+  ],
+  "ch3_abernathy": [
+    {"speaker": "", "line": "Mrs. Abernathy has a clipboard with her, borrowed from the church hall, and there is already a column of names on it."},
+    {"speaker": "Mrs. Abernathy", "line": "I'm making a list of everybody who shops here, dear, with their signatures. Nobody has asked me to, but the Mayor has a clipboard and it seemed to me that we ought to have one as well."}
+  ],
+  "ch3_hearing_pass": [
+    {"speaker": "Judge Hartwell", "line": "This is the third review in the matter of Finch & Son. I approved spending in this case with some reluctance, and I have come to see what was done with it."},
+    {"speaker": "Judge Hartwell", "line": "The shop has been improved, and it still earns more than it owes. Those two facts are not often found in the same file, and I am glad to be able to read them aloud."},
+    {"speaker": "Judge Hartwell", "line": "The plan continues at $250 a week, and any earlier penalty is lifted. When we next discuss this case, I expect to be asked how it ends."},
+    {"speaker": "Ms. Vasquez", "line": "Did you hear that last part? I've been coming to this courtroom for sixteen years, and I could count on one hand the times I've heard the judge say it."}
+  ],
+  "ch3_hearing_pass_with_warning": [
+    {"speaker": "Judge Hartwell", "line": "This is the third review in the matter of Finch & Son. The shop has grown, and in one respect it has not kept up with its own growth."},
+    {"speaker": "Judge Hartwell", "line": "I have weighed that against a long record of payments and filings, and the record is heavier. The court will overlook the one requirement on this occasion."},
+    {"speaker": "Judge Hartwell", "line": "The plan continues at $250 a week with a warning on the file. Good faith is a kind of savings, and you have just made a withdrawal."},
+    {"speaker": "Ms. Vasquez", "line": "I'll take it, and so should you. Let's leave the building alone for a while and put the savings back."}
+  ],
+  "ch3_hearing_partial": [
+    {"speaker": "Judge Hartwell", "line": "This is the third review in the matter of Finch & Son. The court permitted this shop to expand under constraint, and I see rather better evidence of the one than of the other."},
+    {"speaker": "Judge Hartwell", "line": "The business is sound enough to continue. It is not sound enough to continue on the ordinary terms, because the creditors are now carrying part of the risk."},
+    {"speaker": "Judge Hartwell", "line": "The required payment will be $312.50 a week, on probation, until a later review allows me to reduce it."},
+    {"speaker": "Ms. Vasquez", "line": "Remember that the coverage is measured against the new payment, so everything just got a little steeper. We've climbed out of this sort of thing before."}
+  ],
+  "ch3_hearing_fail": [
+    {"speaker": "Judge Hartwell", "line": "This is the third review in the matter of Finch & Son. I have looked for a way to describe these figures kindly, and I have not found one that is also accurate."},
+    {"speaker": "Judge Hartwell", "line": "The shop has not carried the weight that was put on it. I am raising the required payment to $375 a week, so that whatever it does earn reaches the people who are owed."},
+    {"speaker": "Judge Hartwell", "line": "We will meet again in six weeks with the same requirements before us. If the shop cannot meet them then, I will convert the case."},
+    {"speaker": "Ms. Vasquez", "line": "There's no more building until this is behind us, and I'm saying that as your friend. Come by tomorrow evening and we'll go through every cost you have."}
+  ],
+  "ch3_hearing_liquidation": [
+    {"speaker": "Judge Hartwell", "line": "This shop was given a second opportunity to meet the third review. I have the figures from those six weeks, and I have read them more than once."},
+    {"speaker": "Judge Hartwell", "line": "It has been asked to carry more than it can bear, and I do not believe that a further delay would change the answer. The creditors have waited as long as the law allows."},
+    {"speaker": "Judge Hartwell", "line": "The case is converted to Chapter 7, and Finch & Son will be closed and sold. I am sorry to do it to a shop that came as far as this one."},
+    {"speaker": "Ms. Vasquez", "line": "You got further than anyone at the bank thought you would, and I told them so every Friday. Leave the keys for now, and I'll walk home with you."}
+  ],
+  "ch3_insolvent": [
+    {"speaker": "Judge Hartwell", "line": "I have brought this hearing forward because the shop has had less than nothing in the till for three weeks. The improvements are handsome, but they cannot be used to pay anyone."},
+    {"speaker": "Judge Hartwell", "line": "The plan is clear on this point, and I have no discretion to exercise. The case is converted to Chapter 7."},
+    {"speaker": "Ms. Vasquez", "line": "It was a good shop, and it got too heavy to hold up. I've seen it happen to people with forty years behind them, so please don't decide that it was only you."}
+  ],
+  "ch3_praise": [
+    {"speaker": "Judge Hartwell", "line": "I understand that the shop now sells imported goods, and that people buy them. My clerk has asked me to state for the record that she recommends the tea."},
+    {"speaker": "Judge Hartwell", "line": "The town thinks well of this shop, and it has gone on thinking so during a period of change. That is harder to keep than it is to win."},
+    {"speaker": "Judge Hartwell", "line": "The equipment has been looked after since it was bought. I am always pleased to see that somebody has read the maintenance schedule."}
+  ],
+  "ch4_opening": [
+    {"speaker": "Ms. Vasquez", "line": "I'd like you to sign at the bottom, please, and then I'd like a moment to look at it. This is the exit plan. I have only ever filed two of them, and I've kept a copy of both."},
+    {"speaker": "Ms. Vasquez", "line": "It says that in twelve weeks the shop will be able to manage without the court. The judge has written five things on the list, and I think you can do all of them if we start now."},
+    {
+      "speaker": "Ms. Vasquez",
+      "line": "They're all on the Chapter tab, but some of them take longer than the others. Which one would you like to talk about?",
+      "choices": [
+        {
+          "label": "How much do I still owe?",
+          "reply": [
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "The principal has to come down to $12,000, which is half of what your father owed when we started. The required payment won't do that by itself, so you'll have to pay extra in most weeks."
+            },
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "Start in the first week and pick an amount you can keep up. If we leave it until the end, it will be fighting with your savings for the same money."
+            }
+          ]
+        },
+        {
+          "label": "What else is on the list?",
+          "reply": [
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "A profit in six of the last eight weeks, court confidence of seventy, and $2,500 in reserve after the last plan is funded. Your suppliers have to average sixty, and so does your name in town."
+            },
+            {
+              "speaker": "Ms. Vasquez",
+              "line": "If we fall short, the judge can raise the payment and look again in six weeks. It isn't the end if that happens, but I'd very much like to do this once."
+            }
+          ]
+        },
+        {
+          "label": "I'm ready to start.",
+          "reply": []
+        }
+      ]
+    },
+    {"speaker": "Ms. Vasquez", "line": "There's a line here for the owner's signature, and I've written that Walter is away and that you're acting for him. It has been true all along. I only noticed today how odd it looks on paper."}
+  ],
+  "ch4_notice": [
+    {"speaker": "", "line": "A letter has come from the town hall in a heavy cream envelope. It is addressed to The Owner or Occupier, and somebody has underlined the second word in pencil."},
+    {"speaker": "", "line": "“Notice of proposed rezoning. The town may review any property on this block whose ownership or use is not in good order. No action is required from you at this time.”"},
+    {"speaker": "Ms. Vasquez", "line": "I don't like a letter that tells me not to do anything. You're making your payments and the shop is in good order, so put this somewhere safe and let me ask a few questions."}
+  ],
+  "ch4_sam": [
+    {"speaker": "", "line": "Sam is outside with a phone, taking pictures of the front of the shop, the lamppost, and a man in a good coat who is walking away quite quickly."},
+    {"speaker": "Sam", "line": "He was measuring your door. I asked him what for and he said it was for the new plans, and then he said to forget he'd said that."},
+    {"speaker": "Sam", "line": "I'm not very good at forgetting things, so I wrote it down. I put the date on it as well, because they always ask for the date."}
+  ],
+  "mayor_ch4": [
+    {"speaker": "Aldous Crane", "line": "I wanted to be the first to congratulate you. The clerk tells me the case may close by the end of the season, which is a good deal sooner than any of us had planned for."},
+    {"speaker": "Aldous Crane", "line": "I do have one small question, and it's only for our records. When you file these papers, whose name goes on the line for the owner? Yours? And how old would you be now?"},
+    {"speaker": "Aldous Crane", "line": "No, don't look so worried. It's a very old town with some very old rules, and I like to be sure that everybody is where they ought to be."}
+  ],
+  "ch4_abernathy": [
+    {"speaker": "", "line": "Mrs. Abernathy puts her clipboard down on the counter. There are four pages on it now, and the names run down both sides of each one."},
+    {"speaker": "Mrs. Abernathy", "line": "That's everyone, dear, and I've had them put how long they've known the family. Mr. Okafor says a signature is worth more if it says what it's a signature for."},
+    {"speaker": "Mrs. Abernathy", "line": "I don't know what it's for myself yet. I've simply noticed that the people who mean well keep asking how you are, and the other sort keep asking who you are."}
+  ],
+  "ch4_hearing_pass": [
+    {"speaker": "Judge Hartwell", "line": "This is the exit review in the matter of Finch & Son. I have five requirements in front of me, and I have put a mark beside every one of them."},
+    {"speaker": "Judge Hartwell", "line": "The debt has been halved, there are savings in hand, and the people who deal with this shop speak well of it. I do not often get to read a list like this one from top to bottom."},
+    {"speaker": "Judge Hartwell", "line": "I find that the plan has been carried out. The case will go to its final session, where anyone with an interest in the property may be heard, and then I expect to sign the order."},
+    {"speaker": "Ms. Vasquez", "line": "I had a speech ready in case it went the other way, and I've just realized I don't have one for this. Go and tell Mrs. Abernathy. I'll be along when I can see properly."}
+  ],
+  "ch4_hearing_pass_with_warning": [
+    {"speaker": "Judge Hartwell", "line": "This is the exit review in the matter of Finch & Son. Four of the five requirements have been met, and I have spent most of the morning on the fifth."},
+    {"speaker": "Judge Hartwell", "line": "I do not like to release a shop with something left undone. I like it even less when a long and honest record is ignored, and this shop has a long and honest record."},
+    {"speaker": "Judge Hartwell", "line": "The court will overlook the shortfall. The case will go to its final session, where anyone with an interest in the property may be heard, and I would ask you to put the matter right before then."},
+    {"speaker": "Ms. Vasquez", "line": "That was your good name paying the difference. It's what a good name is for, but I'd like us to walk into that last session with nothing for anybody to point at."}
+  ],
+  "ch4_hearing_partial": [
+    {"speaker": "Judge Hartwell", "line": "This is the exit review in the matter of Finch & Son. The shop has come close, and I want to say so before I say anything else."},
+    {"speaker": "Judge Hartwell", "line": "I cannot release a business from the court's protection when it is only nearly ready. If I am wrong about that, it costs you six weeks. If I were wrong the other way, it could cost you the shop."},
+    {"speaker": "Judge Hartwell", "line": "The required payment will be $312.50 a week, on probation, and we will meet again in six weeks with the same list."},
+    {"speaker": "Ms. Vasquez", "line": "It's six more weeks, and you've already done far more than that. Let's find the one that got away and spend all our time on it."}
+  ],
+  "ch4_hearing_fail": [
+    {"speaker": "Judge Hartwell", "line": "This is the exit review in the matter of Finch & Son. I was looking forward to it, and I have had to put that aside in order to read the figures properly."},
+    {"speaker": "Judge Hartwell", "line": "The shop is not ready to stand without the court. I am raising the required payment to $375 a week, because the creditors were told that they would be nearly finished by now."},
+    {"speaker": "Judge Hartwell", "line": "The same requirements will be reviewed in six weeks. If they are failed a second time, I will have no choice but to convert the case."},
+    {"speaker": "Ms. Vasquez", "line": "I know how near this felt. We'll take the list home tonight and work out what can be mended in six weeks, and we'll start with whatever is worst."}
+  ],
+  "ch4_hearing_liquidation": [
+    {"speaker": "Judge Hartwell", "line": "This is the second exit review in a row at which the shop has fallen well short. I have looked for a third way to read the plan, and the law does not offer me one."},
+    {"speaker": "Judge Hartwell", "line": "I have rarely seen a debt worked at so patiently, and I would like the record to show it. I am sorry that the record is all I can offer."},
+    {"speaker": "Judge Hartwell", "line": "The case is converted to Chapter 7. Finch & Son will be closed, and the building will be offered for sale."},
+    {"speaker": "", "line": "At the back of the courtroom the Mayor closes a small notebook and puts it away in his coat."},
+    {"speaker": "Ms. Vasquez", "line": "Don't look at him, look at me. You carried this for most of a year, and nobody who was here will ever be able to say that you didn't."}
+  ],
+  "ch4_insolvent": [
+    {"speaker": "Judge Hartwell", "line": "I had this case marked for release, and I have had to call it back early. There has been less than nothing in the till for three weeks."},
+    {"speaker": "Judge Hartwell", "line": "A shop may be loved by its customers and trusted by its suppliers, and it must still be able to pay them. The case is converted to Chapter 7."},
+    {"speaker": "Ms. Vasquez", "line": "We could see the end of it from here, and I think that's what makes it so hard. I'll stay with you while they do the inventory, because you shouldn't have to count it alone."}
+  ],
+  "ch4_praise": [
+    {"speaker": "Judge Hartwell", "line": "I am told that nobody has been turned away from an empty shelf in two months. It is a small thing to say in a courtroom, and a large thing to be able to say about a shop."},
+    {"speaker": "Judge Hartwell", "line": "The building itself is in good repair. I walked past it on Sunday to see for myself, and I was offered a biscuit by a lady who did not appear to work there."}
+  ]
+}
