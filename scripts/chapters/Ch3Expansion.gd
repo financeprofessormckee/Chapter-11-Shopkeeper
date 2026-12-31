@@ -27,6 +27,8 @@ const BEATS := {2: "ch3_castellan", 5: "ch3_okafor", 7: "mayor_ch3", 10: "ch3_ab
 const TOPICS := {"funds": 3, "coverage": 2, "surplus": 1, "upgrade": 0}
 
 static func evaluate(history: Array, current: Dictionary) -> Dictionary:
+	# A second review is shorter than the window, so it counts only its own weeks.
+	var window := mini(WINDOW, current.get("review_weeks", DEADLINE))
 	var good := 0
 	var total := 0.0
 	var billed := 0
@@ -43,10 +45,10 @@ static func evaluate(history: Array, current: Dictionary) -> Dictionary:
 		"primary": [
 			{"label": "Upgrades completed   %d / 1   (bought before the final week's plan)" % current.capex_tier,
 				"met": current.capex_tier >= 1},
-			{"label": "Nonnegative margin   %d weeks   (need %d of the last %d)" % [good, GOOD_WEEKS, WINDOW],
+			{"label": "Nonnegative margin   %d weeks   (need %d of the last %d)" % [good, GOOD_WEEKS, window],
 				"met": good >= GOOD_WEEKS},
 			{"label": "Debt coverage   %s   (operating income ÷ required payment, last %d weeks)" % [
-				"no payments due" if debt_free else "%.2f / 1.20" % coverage, WINDOW],
+				"no payments due" if debt_free else "%.2f / 1.20" % coverage, window],
 				"met": debt_free or coverage >= COVERAGE},
 			{"label": "Closing cash   $%.2f / $1,500" % current.cash, "met": current.cash >= CASH}],
 		"commendations": [

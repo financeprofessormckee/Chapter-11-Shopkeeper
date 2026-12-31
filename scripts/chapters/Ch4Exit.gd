@@ -29,6 +29,8 @@ const BEATS := {2: "ch4_notice", 5: "ch4_sam", 7: "mayor_ch4", 10: "ch4_abernath
 const TOPICS := {"principal": 1, "savings": 3, "earnings": 0, "trust": 2, "neighbors": 4}
 
 static func evaluate(history: Array, current: Dictionary) -> Dictionary:
+	# A second review is shorter than the window, so it counts only its own weeks.
+	var window := mini(WINDOW, current.get("review_weeks", DEADLINE))
 	var good := 0
 	var stockouts := 0
 	var recent := history.slice(-WINDOW)
@@ -37,7 +39,7 @@ static func evaluate(history: Array, current: Dictionary) -> Dictionary:
 		stockouts += int(week.stockout_week)
 	return {
 		"primary": [
-			{"label": "Margin above zero   %d weeks   (need %d of the last %d)" % [good, GOOD_WEEKS, WINDOW],
+			{"label": "Margin above zero   %d weeks   (need %d of the last %d)" % [good, GOOD_WEEKS, window],
 				"met": good >= GOOD_WEEKS},
 			{"label": "Principal still owed   $%.2f   (at most $12,000)" % current.principal,
 				"met": current.principal <= PRINCIPAL},
@@ -48,7 +50,8 @@ static func evaluate(history: Array, current: Dictionary) -> Dictionary:
 				current.supplier_reliability_avg, current.reputation],
 				"met": current.supplier_reliability_avg >= RELIABILITY and current.reputation >= REPUTATION}],
 		"commendations": [
-			{"label": "Weeks that ran out of stock   %d   (none in the last %d)" % [stockouts, WINDOW],
+			{"label": "Weeks that ran out of stock   %d   (%s)" % [stockouts, "none in the last %d" % WINDOW if window == WINDOW
+				else "needs %d weeks, so this review cannot earn it" % WINDOW],
 				"met": recent.size() == WINDOW and stockouts == 0},
 			{"label": "Shop condition   %.1f / 70" % current.condition, "met": current.condition >= CONDITION}]
 	}

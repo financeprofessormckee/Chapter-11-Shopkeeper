@@ -98,6 +98,8 @@ func _spine(h) -> void:
 	c.start_chapter("ch4", good)
 	h.assert_false("nothing pending at the start", c.flags.finale_pending)
 	_review(c, good)
+	h.assert_true("the first review counts eight weeks", c.state.primary[0].label.contains("of the last 8")
+		and c.state.commendations[0].label.contains("none in the last 8"))
 	h.assert_true("passing leads to the finale", c.state.status == "completed" and c.flags.finale_pending)
 	c.resume()
 	h.assert_true("and does not end the game", c.chapter_id == "ch4" and c.state.status == "completed" and c.flags.finale_pending)
@@ -116,6 +118,8 @@ func _spine(h) -> void:
 		and c.flags.probation and not c.flags.punitive and not c.flags.finale_pending)
 	c.resume()
 	h.assert_true("six fresh weeks", c.deadline == 6 and c.elapsed == 0 and c.started == 12 and c.flags.probation)
+	h.assert_true("the retry counts six weeks", c.state.primary[0].label.contains("need 6 of the last 6"))
+	h.assert_true("and cannot praise the shelves", c.state.commendations[0].label.contains("cannot earn it") and not c.state.commendations[0].met)
 	_review(c, poor)
 	h.assert_true("a first failure after a partial extends", c.state.outcome.verdict == "Fail" and c.state.status == "extended"
 		and c.flags.punitive and not c.flags.probation)

@@ -64,7 +64,7 @@ func record_event(event_type: String, payload := {}) -> void:
 
 func _score(snapshot: Dictionary) -> Dictionary:
 	var evaluator = rules()
-	var score: Dictionary = evaluator.evaluate(history, snapshot)
+	var score: Dictionary = evaluator.evaluate(history, snapshot.merged({"review_weeks": deadline}))
 	score.title = evaluator.TITLE
 	score.remaining = deadline - elapsed
 	score.deadline = deadline
