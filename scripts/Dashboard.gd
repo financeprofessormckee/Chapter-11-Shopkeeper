@@ -200,7 +200,7 @@ static func fill_menus(game) -> void:
 
 
 # Everything that happens as a week opens, in one sitting: the week's event, then
-# the chapter opening or beat, then the judge's status conference.
+# the chapter opening or beat, the judge's status conference, then any new offer.
 static func week_scene(game) -> Array:
 	var chapter = game.chapter
 	var lines: Array = game.dialogue.get_scene("%s_%s" % [game.events.history.back().id, chapter.chapter_id])
@@ -213,6 +213,8 @@ static func week_scene(game) -> Array:
 		lines += game.dialogue.get_scene(rules.OPENING if weeks == 0 else rules.BEATS.get(weeks, ""))
 	if rules.CONFERENCES and weeks > 0 and weeks % 4 == 0:
 		lines += game.dialogue.get_conference(tip_topic(chapter), game.cycle.current_week)
+	if game.offers.current.get("week") == game.cycle.current_week:
+		lines += game.dialogue.get_scene("offer_" + game.offers.current.id)
 	return lines
 
 
@@ -231,6 +233,7 @@ static func restore(game, data: Dictionary) -> void:
 	var models: Dictionary = game._models()
 	for id in models:
 		models[id].deserialize(data[id])
+	game._apply_terms()
 	game.cycle = preload("res://scripts/DayCycleModel.gd").new()
 	game.cycle.current_week = int(data.week)
 	game.opening_bill = data.opening_bill

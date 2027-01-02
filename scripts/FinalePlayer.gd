@@ -68,6 +68,7 @@ static func summary(game) -> String:
 		game.chapter.started + game.chapter.elapsed, game._money(game.debt.principal), game._money(game.debt.START_PRINCIPAL)]
 	text += "Cash in the till   %s     •     Regular customers   %d     •     Reputation   %d / 100\n\n" % [
 		game._money(game.ledger.cash), roundi(game.demand.customer_base), roundi(game.brand.reputation)]
+	text += preload("res://scripts/OffersPanel.gd").decided_text(game.offers, data.decisions)
 	text += "[color=#92dec5][font_size=26]What the Mayor was telling you[/font_size][/color]\n%s\n" % data.intro
 	for quote in data.quotes:
 		text += "\n[color=#ffd187]\"%s\"[/color]\n%s\n" % [quote.said, quote.meant]

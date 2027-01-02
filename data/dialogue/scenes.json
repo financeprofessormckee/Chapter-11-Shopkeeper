@@ -346,5 +346,85 @@
   "ch4_praise": [
     {"speaker": "Judge Hartwell", "line": "I am told that nobody has been turned away from an empty shelf in two months. It is a small thing to say in a courtroom, and a large thing to be able to say about a shop."},
     {"speaker": "Judge Hartwell", "line": "The building itself is in good repair. I walked past it on Sunday to see for myself, and I was offered a biscuit by a lady who did not appear to work there."}
+  ],
+  "offer_truck": [
+    {"speaker": "Otto Hartmann", "line": "I have a proposal, and my wife has made me write it down so that I don't talk for an hour. For fourteen weeks you come to me first, and my flour costs you eighteen percent less."},
+    {"speaker": "Otto Hartmann", "line": "The others will hear about it before lunch, and they won't thank either of us. If you would rather keep four friends, then the four of us could share one truck to your door. You would pay $1,500 toward it, and we would all charge you a little less."}
+  ],
+  "offer_truck_a": [
+    {"speaker": "Otto Hartmann", "line": "Good, we'll shake on it. June Greenfield will stop waving at my truck now, so please wave at hers twice."}
+  ],
+  "offer_truck_b": [
+    {"speaker": "June Greenfield", "line": "Otto drives, I load, and Cass isn't allowed to touch the radio. You should see it in the prices from this week, and if you don't, come and tell me."}
+  ],
+  "offer_noon": [
+    {"speaker": "Mr. Okafor", "line": "I've got three crews on the school roof from Monday. That's forty-five lunches a week, if you can do them two dollars cheaper, and I'd need them all at noon."},
+    {"speaker": "Mrs. Abernathy", "line": "Noon is when the ladies come in, dear. We had wondered about a table by the window, and I know of several people who would come if there were somewhere to sit. Nobody will sit down next to forty-five wet boots, though."}
+  ],
+  "offer_noon_a": [
+    {"speaker": "Mr. Okafor", "line": "I'll tell them to wipe their feet, and I'd expect about half of them to do it. They eat fast, if that's any comfort to Mrs. Abernathy."}
+  ],
+  "offer_noon_b": [
+    {"speaker": "Mrs. Abernathy", "line": "I've brought a cloth for it already, because I was hopeful. Mr. Okafor says his crews can eat in the truck, and he was very nice about it."}
+  ],
+  "offer_schedule": [
+    {"speaker": "Ms. Vasquez", "line": "I have two letters from the bank, and you can take one of them or neither. With the first, you pay $450 a week until the next hearing, and $600 comes off the loan today."},
+    {"speaker": "Ms. Vasquez", "line": "With the second you pay only $150, and $250 goes onto the loan. Your debt coverage is worked out from whichever payment you choose, so have the Chapter tab open while you think about it."}
+  ],
+  "offer_schedule_a": [
+    {"speaker": "Ms. Vasquez", "line": "Then I'll take this one back to the bank before they change their minds. It's a steep few weeks, and every one of them has to earn its payment."}
+  ],
+  "offer_schedule_b": [
+    {"speaker": "Ms. Vasquez", "line": "That gives you some air, and I think it's a sensible thing to buy. Just remember that it was bought, because the loan will be longer when you look at it again."}
+  ],
+  "offer_shelf": [
+    {"speaker": "Rosa Castellan", "line": "I would like the shelf by the door. The cabinet will cost you $2,400, and more people will ask for what I send. There will be a little less room for flour, and I think the flour will survive it."},
+    {"speaker": "Cass Pennywhistle", "line": "Or you give that shelf to me for fourteen weeks! I fill it with dented tins, you keep $170 a week, and it costs you nothing to set up. Rosa will stop speaking to us both, and one or two people will say the place has gone downhill."}
+  ],
+  "offer_shelf_a": [
+    {"speaker": "Rosa Castellan", "line": "The cabinet was my aunt's, and it has a lock that does not work. Put the tea at the height of the eye and the saffron where you can see it from the counter."}
+  ],
+  "offer_shelf_b": [
+    {"speaker": "Cass Pennywhistle", "line": "You won't regret it, and if you do, it's only fourteen weeks. I'll put the tins with labels at the front."}
+  ],
+  "offer_book": [
+    {"speaker": "Sam", "line": "My mom asked if she could pay you at the end of the month. I said I'd ask, and then about nine other people told me they'd want that too. They said they'd buy more, if that helps."},
+    {"speaker": "Otto Hartmann", "line": "So now you would be the one who waits for the money. Most of it comes, and some of it moves to another town. You could also take a little off the price for people who pay at the counter, and sleep better."}
+  ],
+  "offer_book_a": [
+    {"speaker": "Sam", "line": "I made you a notebook for it, with a page for each person. I put my mom first, so that she can see everyone else can see her."}
+  ],
+  "offer_book_b": [
+    {"speaker": "Otto Hartmann", "line": "A little less from each of them, and all of it in the drawer on Friday. My father would have done the same, and he would have told everybody about it."}
+  ],
+  "offer_backroom": [
+    {"speaker": "Mr. Okafor", "line": "I measured your back wall again. I can put a door through it and make that room part of the shop for $3,500, which is what it costs me. I'd want you to have the price in writing."},
+    {"speaker": "Cass Pennywhistle", "line": "If you're not going to use that room, I will! I'd give you $150 a week for it, every Friday. I'd need a bit of your floor to get the boxes in and out, mind you."}
+  ],
+  "offer_backroom_a": [
+    {"speaker": "Mr. Okafor", "line": "Then we start on Monday, and it'll be loud until Thursday. Bigger rooms need more sweeping, so put that in your figures now."}
+  ],
+  "offer_backroom_b": [
+    {"speaker": "Cass Pennywhistle", "line": "Lovely, I'll bring the umbrellas over tonight. Don't ask how many there are, because I'd have to tell you."}
+  ],
+  "offer_savings": [
+    {"speaker": "Ms. Vasquez", "line": "You have real money in the till now, so the bank has made an offer. If you pay $4,500 early, they'll take $5,150 off the loan. You would be a good deal closer to the $12,000, with a good deal less in hand."},
+    {"speaker": "June Greenfield", "line": "I said I'd never ask a shop for this. My seed bill and the tractor have come due in the same month, and $4,500 would see me through. You'd have it back in nine weeks, and my prices would come down for you, whatever happens."}
+  ],
+  "offer_savings_a": [
+    {"speaker": "Ms. Vasquez", "line": "I'll walk it over myself, because I want to see the face of the man who said you'd never do it. June will find another way, and she said to tell you she means that."}
+  ],
+  "offer_savings_b": [
+    {"speaker": "June Greenfield", "line": "I've written the date on the barn door, where I have to look at it. I don't know how to say thank you for this properly, so there are beans in the truck."}
+  ],
+  "offer_supper": [
+    {"speaker": "Mrs. Abernathy", "line": "The church hall is giving a supper in three weeks, three hundred plates, and they want it all from you. They would pay your ordinary prices, and you'd pay $400 for the kitchen. If you ran short, dear, I'm afraid people would remember."},
+    {"speaker": "Sam", "line": "Or you could just give it to them. It'd be about $1,400 if the farms help, and everyone in the hall would know whose food it was. Some of them have never even been in here."}
+  ],
+  "offer_supper_a": [
+    {"speaker": "Mrs. Abernathy", "line": "I've told them yes, and I've told them you are never late. You had better begin ordering early, because three hundred plates won't fit in one delivery."}
+  ],
+  "offer_supper_b": [
+    {"speaker": "Sam", "line": "I'm carrying the plates, and I've practiced with four at once. Mrs. Abernathy says she's only coming to see who takes seconds."}
   ]
 }

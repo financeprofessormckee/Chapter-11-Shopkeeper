@@ -8,6 +8,7 @@ var principal := START_PRINCIPAL
 var payment_streak := 0
 var probation := false
 var punitive := false
+var weekly := REQUIRED_WEEKLY_PAYMENT # An offer can change it until a hearing.
 
 
 func rate(confidence: float) -> float:
@@ -17,7 +18,7 @@ func rate(confidence: float) -> float:
 func quote(confidence: float) -> Dictionary:
 	var interest := principal * rate(confidence)
 	var balance := principal + interest
-	var due := REQUIRED_WEEKLY_PAYMENT * (1.5 if punitive else (1.25 if probation else 1.0))
+	var due := weekly * (1.5 if punitive else (1.25 if probation else 1.0))
 	return {"interest": interest, "required": minf(balance, due), "balance": balance}
 
 

@@ -9,6 +9,7 @@ const IMPORTER := "castellan" # The only source of specialty goods.
 
 var roster := {}
 var invoices: Array[Dictionary] = []
+var deals := {} # Supplier id to a price multiplier, from an offer now in force.
 
 
 func _init() -> void:
@@ -33,7 +34,7 @@ func _terms(id: String) -> int:
 func quote(id: String) -> Dictionary:
 	var supplier: Dictionary = roster[id]
 	var score: int = supplier.reliability
-	return {"reliability": score, "unit_cost_mult": (550 - score) / 500.0,
+	return {"reliability": score, "unit_cost_mult": (550 - score) / 500.0 * deals.get(id, 1.0),
 		"credit_terms": TERMS[_terms(id)], "on_credit": _terms(id) > 0, "delivery_ok": score >= 30}
 
 

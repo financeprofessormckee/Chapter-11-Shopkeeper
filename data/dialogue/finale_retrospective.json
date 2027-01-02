@@ -11,5 +11,23 @@
     {"scene": "mayor_ch4", "said": "When you file these papers, whose name goes on the line for the owner? Yours? And how old would you be now?",
       "meant": "By then he had found his law, and he was checking that it would fit you."}
   ],
+  "decisions": {
+    "truck": {"a": "You bought from Otto first, and it was some time before June waved at his truck again.",
+      "b": "Four suppliers still share one truck to your door, and Cass has never been allowed near the radio."},
+    "noon": {"a": "The crews finished the school roof and kept coming in at noon, because by then it was where they ate.",
+      "b": "The table by the window has a cloth on it, and the ladies have begun to call it theirs."},
+    "schedule": {"a": "You paid the bank faster than it asked, in the same weeks that you were building.",
+      "b": "You bought yourself a few lighter payments, and you paid for them later as you'd said you would."},
+    "shelf": {"a": "Rosa's cabinet stands by the door, and its lock still doesn't work.",
+      "b": "Cass had the shelf by the door for fourteen weeks. The last of the dented tins went to Sam."},
+    "book": {"a": "Sam's notebook is behind the counter. Most of the pages are crossed out, and a few never will be.",
+      "b": "You took a little off the price for anyone who paid at the counter, and nobody ever owed you anything."},
+    "backroom": {"a": "There is a door in the back wall now, and Mr. Okafor knocks on the frame whenever he goes through it.",
+      "b": "The back room is full of Cass's boxes, and some of them are umbrellas."},
+    "savings": {"a": "You paid $4,500 early, and the man at the bank who had said you never would was asked to sign for it.",
+      "b": "June paid you back in the week she had written on her barn door."},
+    "supper": {"a": "You sold the church hall three hundred plates, and Mrs. Abernathy counted them.",
+      "b": "You gave the church hall its supper, and some of the people who ate it had never been in the shop before. They have now."}
+  },
   "closing": "The sign still says Finch & Son. Your father has offered to repaint it with your name first, and you've told him that it can wait until Friday's order is in."
 }
