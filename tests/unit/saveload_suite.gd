@@ -109,7 +109,7 @@ func _bad_files(h, game) -> void:
 	game.buy.pressed.emit()
 	var before: Dictionary = game.save_state()
 	var wrong: Dictionary = before.duplicate(true)
-	wrong.version = 6
+	wrong.version = 7
 	var corrupt: Dictionary = before.duplicate(true)
 	corrupt.suppliers.roster.hartmann.tier = 9
 	var fractional: Dictionary = before.duplicate(true)

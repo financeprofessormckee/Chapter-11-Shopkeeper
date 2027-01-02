@@ -27,6 +27,10 @@ static func migrate(data: Dictionary, version: int) -> bool:
 		if not _add_chapter_four(data):
 			return false
 		data.version = 5.0
+	if data.version == 5:
+		# v5 had no offers. Those whose week has passed are never made.
+		data.offers = {"current": {}, "answers": {}, "running": [], "due": []}
+		data.version = 6.0
 	return data.version == version
 
 

@@ -1,7 +1,7 @@
 extends Control
 
 const START_CASH := 3000.0
-const SAVE_VERSION := 5
+const SAVE_VERSION := 6
 const Dashboard := preload("res://scripts/Dashboard.gd")
 var events := preload("res://scripts/RandomEventsModel.gd").new()
 @onready var event_log := RichTextLabel.new()
@@ -10,6 +10,8 @@ var events := preload("res://scripts/RandomEventsModel.gd").new()
 const SaveFile := preload("res://scripts/SaveFile.gd")
 const Expansion := preload("res://scripts/ExpansionPanel.gd")
 const Hearing := preload("res://scripts/HearingPanel.gd")
+const Offers := preload("res://scripts/OffersPanel.gd")
+var offers := preload("res://scripts/OffersModel.gd").new()
 var save_path := "user://shopkeep_save.json"
 var last_statement := {}
 @onready var save_button := Button.new()
@@ -92,6 +94,7 @@ func _ready() -> void:
 	_setup_chapter()
 	Dashboard.setup_save(self)
 	Dashboard.setup_events(self)
+	Offers.setup(self)
 	serve.text = "Open Shop  /  +1 demand"
 	actions.add_child(buy)
 	actions.add_child(serve)
@@ -301,7 +304,7 @@ func _preview(_value: float) -> void:
 		_money(plan.marketing), _money(plan.maintenance), _money(plan.extra)]
 	plan_label.text += "\nReserve %s   •   Required %s%s" % [
 		_money(plan.reserve), _money(bill.required), " (will miss)" if ledger.cash < bill.required else ""]
-	plan_label.text += Expansion.plan_text(self, plan) + Dashboard.credit_text(self, q, plan.order, _invoices())
+	plan_label.text += Offers.plan_text(self) + Expansion.plan_text(self, plan) + Dashboard.credit_text(self, q, plan.order, _invoices())
 	var projected := pending.duplicate()
 	projected.debt_service = bill.required + plan.extra if ledger.cash >= bill.required else 0.0
 	projected.cash_change -= projected.debt_service
@@ -355,11 +358,15 @@ func realize_week() -> void:
 	var shop := premises.update_week(prev_plan.get("maintenance", 0.0))
 	if events.broken:
 		shop.efficiency_mult -= 0.1
-	demand.volatility = fx.traffic - 1.0
+	var promised := offers.promised(cycle.current_week)
+	demand.volatility = fx.traffic * offers.traffic() - 1.0
 	risk = shop.breakdown_risk
 	var traffic := demand.update_week(inventory.price, prev_plan.marketing, shop.condition,
-		brand.reputation, brand.tolerance(), service_units, shop.expansion_bonus)
+		brand.reputation, brand.tolerance(), service_units + offers.units(cycle.current_week),
+		shop.expansion_bonus + offers.room())
 	demand.volatility = 0.0
+	if inventory.specialty_launched:
+		traffic.specialty_units += offers.specialty()
 	var requested: int = traffic.demand_units
 	# Capacity can restrict service but cannot create extra customers.
 	var servable := mini(requested, roundi(requested * shop.efficiency_mult))
@@ -368,7 +375,8 @@ func realize_week() -> void:
 	var served := float(sales.units_sold) / requested if requested else 0.0
 	var standing_result := brand.update_week(prev_plan.marketing, served, sales.stockout_week,
 		inventory.price / Demand.REFERENCE_PRICE, shop.condition, traffic.new_collapse)
-	brand.reputation = clampf(brand.reputation + fx.reputation, 0, 100)
+	var short: bool = not promised.is_empty() and sales.stockout_week
+	brand.reputation = clampf(brand.reputation + fx.reputation + (promised.reputation if short else 0), 0, 100)
 	standing_result.reputation = brand.reputation
 	standing_result.price_tolerance_mult = brand.tolerance()
 	sales.unserved = requested - servable
@@ -376,10 +384,11 @@ func realize_week() -> void:
 	sales.merge(standing_result)
 	var costs: float = prev_plan.other + sales.carrying + sales.waste
 	var prepaid: float = sales.cogs + sales.waste - opening_bill + prev_plan.get("prepaid", 0.0)
-	costs += fx.expense
+	costs += fx.expense + offers.expense() + (promised.expense if short else 0)
 	if events.paid:
 		costs += events.REPAIR
 		prepaid += events.REPAIR
+	ledger.prepay(offers.lent())
 	pending = ledger.update_week(sales.revenue, sales.cogs, shop.upkeep_cost, costs, 0.0, prepaid)
 	pending.merge(sales)
 	pending.merge(traffic)
@@ -406,6 +415,7 @@ func apply_consequences() -> void:
 		var terms := suppliers.update_week(cycle.current_week, id, cost, ledger.cash, imports)
 		last_standing = court.update_week(last_payment, filed, pending.operating_margin,
 			ledger.cash, terms.confidence_delta, met_officer)
+		_settle_offers()
 		var result := chapter.on_week_end(_snapshot())
 		if result.get("outcome"):
 			court.confidence = result.outcome.confidence
@@ -442,10 +452,53 @@ func _start_week() -> void:
 		"due": inventory.deliveries.any(func(lot): return lot.weeks == 1)})
 	inventory.receive_order(fx.delay)
 	demand.customer_base += fx.customers
+	ledger.prepay(-offers.collect(cycle.current_week))
+	var offer := offers.open_week(cycle.current_week, chapter.chapter_id, chapter.elapsed, chapter.deadline == chapter.rules().DEADLINE)
 	if events.history.back().id != "calm":
 		chapter.record_event(events.history.back().id)
 		tabs.current_tab = event_log.get_parent().get_index()
+	if offer:
+		tabs.current_tab = Offers.tab_index(self)
 	talk.play(Dashboard.week_scene(self))
+
+
+# The week's effect of the terms in force, before the court looks at the books.
+func _settle_offers() -> void:
+	var change := offers.settle(suppliers.roster.keys())
+	demand.customer_base = maxf(0, demand.customer_base + change.customers)
+	brand.reputation = clampf(brand.reputation + change.reputation, 0, 100)
+	for id in change.reliability:
+		suppliers._adjust(id, change.reliability[id])
+	_apply_terms()
+
+
+# Prices and the loan payment follow from the offers, so the save doesn't repeat them.
+func _apply_terms() -> void:
+	debt.weekly = offers.payment(debt.REQUIRED_WEEKLY_PAYMENT)
+	for id in suppliers.roster:
+		suppliers.deals[id] = offers.cost(id)
+
+
+func can_answer(choice: String) -> bool:
+	return not offers.current.is_empty() and not hearing.visible and not in_finale and not cycle.in_planning \
+		and (choice == "left" or ledger.cash >= offers.price(choice))
+
+
+func _answer(choice: String) -> void:
+	if not can_answer(choice):
+		return
+	var id: String = offers.current.id
+	var change := offers.answer(choice, chapter.state.remaining)
+	ledger.prepay(-change.get("cash", 0))
+	debt.principal = maxf(0, debt.principal + change.get("loan", 0))
+	demand.customer_base += change.get("customers", 0)
+	for supplier in change.get("reliability", {}):
+		suppliers._adjust(supplier, change.reliability[supplier])
+	_apply_terms()
+	chapter.record_event("offer", {"id": id, "choice": choice})
+	_refresh()
+	phase_button.grab_focus()
+	talk.play(dialogue.get_scene("offer_%s_%s" % [id, choice]), false)
 
 
 func _repair() -> void:
@@ -485,6 +538,7 @@ func _refresh() -> void:
 		standing.text += "   Meeting %.1f" % d.meeting
 	_refresh_people()
 	Expansion.refresh(self)
+	Offers.refresh(self)
 	serve.visible = cycle.current_slot_type() == "Afternoon"
 	sale.visible = serve.visible and not discounted and inventory.price > Demand.REFERENCE_PRICE * 0.8
 	market.text = "Stock %d     /     Price %s     /     Service +%d" % [
@@ -625,7 +679,7 @@ func _can_save() -> bool:
 func _models() -> Dictionary:
 	return {"ledger": ledger, "inventory": inventory, "demand": demand, "debt": debt,
 		"court": court, "planner": planner, "premises": premises, "brand": brand,
-		"suppliers": suppliers, "people": people, "chapter": chapter, "events": events}
+		"suppliers": suppliers, "people": people, "chapter": chapter, "events": events, "offers": offers}
 
 
 func save_state() -> Dictionary:

@@ -133,6 +133,13 @@ static func valid(data: Dictionary, shape: Dictionary) -> bool:
 		shape.ledger[key] = [0.0]
 	shape.inventory.deliveries = [{"units": 0, "cost": 0.0, "weeks": 0, "specialty": false}]
 	shape.suppliers.invoices = [{"id": "", "amount": 0.0, "due": 0, "late": false}]
+	var offers = data.get("offers")
+	if not offers is Dictionary or not offers.get("current") is Dictionary or not offers.get("answers") is Dictionary:
+		return false
+	shape.offers = {"current": {"id": "", "week": 0, "until": 0} if offers.current else {}, "answers": {},
+		"running": [{"id": "", "choice": "", "left": 0}], "due": [{"id": "", "choice": "", "week": 0}]}
+	for id in offers.answers:
+		shape.offers.answers[id] = ""
 	var chapter = data.get("chapter")
 	if not chapter is Dictionary or not chapter.get("event_counts") is Dictionary:
 		return false
@@ -156,6 +163,8 @@ static func valid(data: Dictionary, shape: Dictionary) -> bool:
 	shape.chapter.history = [_snapshot_valid]
 	shape.events.history = [{"week": 1, "id": "", "adverse": false}]
 	if not _matches(data, shape) or not _events_valid(data.events, int(data.week)):
+		return false
+	if not preload("res://scripts/OffersModel.gd").valid(data.offers, int(data.week), data.suppliers.roster):
 		return false
 	for id in data.people.npcs:
 		var npc: Dictionary = data.people.npcs[id]

@@ -18,6 +18,7 @@ const SUITES: Array = [
 	"res://tests/unit/events_suite.gd",
 	"res://tests/unit/dialogue_suite.gd",
 	"res://tests/unit/finale_suite.gd",
+	"res://tests/unit/offers_suite.gd",
 	"res://tests/integration/week_loop_suite.gd",
 	"res://tests/integration/dialogue_flow_suite.gd",
 	"res://tests/integration/hearing_suite.gd",
