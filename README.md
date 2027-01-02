@@ -14,6 +14,7 @@ This is a **beta**. The campaign is complete, but it needs players. [Tell me wha
 2. On Friday, choose **Close the Books** to see the week's sales and cash.
 3. At the Planning Desk, set next week's price, stock order, marketing, maintenance and debt payment. Stock you order now sells next week.
 4. Open the **Chapter** tab to see what the court will ask for at the next hearing.
+5. From about week 16, people bring you offers. The **Offers** tab shows what each answer would do. You can turn any of them down.
 
 ## Your save
 
@@ -21,7 +22,7 @@ Choose **Save** at the start of a week, before your first action. There is one s
 
 ## Known problems
 
-- A careful player has few real decisions after about week 13.
+- The offers that begin around week 16 have been balanced with simulated players only. Tell me if one answer always looks right to you.
 - Cash can be hard to follow from one screen to the next.
 - There are no pictures or sound.
 
@@ -48,9 +49,10 @@ After the first import (`godot --headless --path . --editor --import`), run:
 ```
 GODOT=/path/to/godot bash tests/run_parallel.sh
 GODOT=/path/to/godot bash tests/balance/run_balance.sh
+GODOT=/path/to/godot bash tests/balance/run_offers.sh
 ```
 
-Expect 0 failed in every group and all 26 suites run, then `BALANCE GATE: PASS`.
+Expect 0 failed in every group and all 27 suites run, then `BALANCE GATE: PASS` and `OFFERS GATE: PASS`.
 
 ## Contributing
 
